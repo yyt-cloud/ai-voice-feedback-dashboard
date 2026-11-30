@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1367670581"
+    },
+    "name": {
+      "label": "ワハハマン"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-25T03:53:19-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14832370448"
+  },
+  "title": {
+    "label": "キーボードは可愛くて好きですが…………"
+  },
+  "content": {
+    "label": "何故かアプリを閉じていても裏で時間が加算されて行くため、かなり困っています。（制限時間を超過する事が多々あった為、報告させていただきます。)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

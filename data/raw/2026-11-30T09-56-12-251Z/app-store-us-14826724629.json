@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1860900016"
+    },
+    "name": {
+      "label": "Ant Michael"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-23T17:26:22-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.4"
+  },
+  "id": {
+    "label": "14826724629"
+  },
+  "title": {
+    "label": "Love the app."
+  },
+  "content": {
+    "label": "Honestly, I'm using it right now every time I go to talk to Siri outside of this app. Before I downloaded it, there was no way it was working correctly. It was god-awful. I whispered into this thing with the TV on, and you guys essentially called everything I said, which was pretty cool.\n\nI think this is going to help a lot with how I work day in and day out. The way I found you guys is: my team and me have a publications company called Novelty ThreeSixtyFive, and me and one of the team members, Bill, are doing a series on apps. I came across your app, and I got to say, you got 3 stars already.\n\nCheers",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

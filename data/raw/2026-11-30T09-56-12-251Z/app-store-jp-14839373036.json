@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1950023551"
+    },
+    "name": {
+      "label": "0119JC"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T20:07:55-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14839373036"
+  },
+  "title": {
+    "label": "Simeji部について"
+  },
+  "content": {
+    "label": "Simeji部は結構SNS初心者としては助かりますが、著作権の侵害で芸能人ォあげたらダメっという規制についてです。\n私はMrs.GREENAPPLEさんを推しています。\nミセスさんは公式の写真ならSNSにあげていいというのがありますがSimejiはそれが禁止なんですよね？\nでも写真のところはあげないと投稿できない、限度が分かりづらいのでそこを直してもらいたいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
