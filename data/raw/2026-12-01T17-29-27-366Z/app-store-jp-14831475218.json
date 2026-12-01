@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1858475853"
+    },
+    "name": {
+      "label": "🍊ゆずぽん🍊"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T21:46:38-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14831475218"
+  },
+  "title": {
+    "label": "…うーん"
+  },
+  "content": {
+    "label": "キーボードバグるんだけど、なんこれ意味分からん。\n打てるのに変換しようとしたら勝手に切られるのなんですかコレ。\nバグってたまに変換出来なくなるの辞めてもらって良いですか",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

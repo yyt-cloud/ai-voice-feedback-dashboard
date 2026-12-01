@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1486671713"
+    },
+    "name": {
+      "label": "hernyyygk"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T23:19:19-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14839811626"
+  },
+  "title": {
+    "label": "いいんだけど…"
+  },
+  "content": {
+    "label": "普段から利用させていただいてます。ありがとうございます。使いやすいのですが反応が鈍い時があるので直していただけたらなと思います。具体的に言うと、文字を打った後すぐに濁点（または半濁点）をつけようとして左下を押すと反応しなかったり、文字を打つのにフリック入力をしても反応してくれない時が多々あります。これらの不具合を直していただけたらと思います。ユーザーが訴える様々な不具合に対応している日々だとは思いますが1人のユーザーの意見として受け取って対応していただけると幸いです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
