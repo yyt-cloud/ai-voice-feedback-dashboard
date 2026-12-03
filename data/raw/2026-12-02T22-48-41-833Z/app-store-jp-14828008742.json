@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1994678165"
+    },
+    "name": {
+      "label": "Qnry_D"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T02:19:46-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14828008742"
+  },
+  "title": {
+    "label": "可愛いです！"
+  },
+  "content": {
+    "label": "可愛い着せ替えが沢山あって大満足です！さらに、一日一回無料で貰えるのがとても良いです！使いやすいし何より可愛いので、★５です！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id961047009"
+    },
+    "name": {
+      "label": "とけいだよぉん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T20:58:42-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14843799302"
+  },
+  "title": {
+    "label": "可愛すギンギンゼミ"
+  },
+  "content": {
+    "label": "ほんとにキーボードが可愛くてテンションが上がる！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
