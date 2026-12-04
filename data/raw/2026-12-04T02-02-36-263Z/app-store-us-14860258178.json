@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id27452836"
+    },
+    "name": {
+      "label": "MFBIR"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T17:57:34-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.6"
+  },
+  "id": {
+    "label": "14860258178"
+  },
+  "title": {
+    "label": "Love this!"
+  },
+  "content": {
+    "label": "I was doing the trial, and I already ran out of my words in less than an hour I think. If you use voice to text professionally, socially, to write yourself notes, whatever I think it’s worth it. This is really amazing! Now to look at the price for the full version…",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
