@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id37826911"
+    },
+    "name": {
+      "label": "thethriller"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T09:35:30-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14850309071"
+  },
+  "title": {
+    "label": "Awesome, but no iPad app!"
+  },
+  "content": {
+    "label": "I've had it for a couple days, and it's the best dictation keyboard I've tried on iPhone. I've tried the built-in one, obviously, and Superwhisper as well, and this is by far the best and the fastest. But then the fact that I can't use it on my iPad too, that's a meaningful negative if I have to switch to a different dictation app when I'm on a different device.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
