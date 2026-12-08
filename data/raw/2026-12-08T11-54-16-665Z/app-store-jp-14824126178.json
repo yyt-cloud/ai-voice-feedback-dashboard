@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1950740967"
+    },
+    "name": {
+      "label": "✌︎('ω'✌︎ )イエーイィ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-23T03:08:45-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14824126178"
+  },
+  "title": {
+    "label": "さいこーう(*•̀ᴗ•́*)👍"
+  },
+  "content": {
+    "label": "色んなキーボードや顔文字があってメールしてると楽しいです(˶' ᵕ ' ˶)友達から可愛いって褒められました(/// ^///)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

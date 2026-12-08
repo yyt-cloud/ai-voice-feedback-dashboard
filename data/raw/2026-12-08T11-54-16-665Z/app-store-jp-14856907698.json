@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id37409552"
+    },
+    "name": {
+      "label": "やどきんぐ Slowking"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-30T23:42:14-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14856907698"
+  },
+  "title": {
+    "label": "一括削除がひどい！"
+  },
+  "content": {
+    "label": "さいきん入力した長文が瞬時に消えるの頻発。調べると最近上フリックの一括削除が追加されたとのこと。この手の機能のサイレントアップデートまじ迷惑やめて欲しいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}
