@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1683168229"
+    },
+    "name": {
+      "label": "使ってないニックネームないの？"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T04:32:23-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14828390224"
+  },
+  "title": {
+    "label": "本当に大丈夫？"
+  },
+  "content": {
+    "label": "個人情報もれるとか中国にバレるとかあって心配です。……",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "2"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "2"
+  }
+}
