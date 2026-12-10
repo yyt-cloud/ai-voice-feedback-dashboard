@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1934947347"
+    },
+    "name": {
+      "label": "Trust me pls             \"Yay!"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T20:21:33-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14843703254"
+  },
+  "title": {
+    "label": "It is so good"
+  },
+  "content": {
+    "label": "Okay this is the best app if you need to have perfect words and I'm even using it right now to write this message. You can add stuff to your dictionary so it can have its correct spelling and it can change it for you if you say that word. It is just the best app if you're looking for perfect spelling and you can change the punctuation. It is just the best app ever. I think you guys should get it if you're looking for good typing Also it just wrote that and it didn't have any errors. The thing is I did not use great punctuation so it might not be as clear as it is to you, as it is to me. I would change it but I just felt like I could write this with Wispr Flow and it is such a great app. You guys definitely should download it either way.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

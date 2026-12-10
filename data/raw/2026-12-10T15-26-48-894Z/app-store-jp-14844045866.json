@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1980549446"
+    },
+    "name": {
+      "label": "まるぷーちゃんたろう"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T22:39:18-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14844045866"
+  },
+  "title": {
+    "label": "最高‼️"
+  },
+  "content": {
+    "label": "キーボードを可愛くできるし、キーボードの種類も豊富でいいです！そして絵文字もたくさんあるから可愛いです𖦹‎𖦹‎.ᐟ.ᐟ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

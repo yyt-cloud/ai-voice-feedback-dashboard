@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1995680592"
+    },
+    "name": {
+      "label": "Tsk.Nb"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T19:56:25-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14839345714"
+  },
+  "title": {
+    "label": "邪魔"
+  },
+  "content": {
+    "label": "わざわざ金払ってるんだからキーボード開いた時にでかでかとお知らせ出すのやめろや、こちとら文字打ちやすいから使ってるだけでお知らせもなんも知ったことやないねん\nせめて出さないようにする設定作ってくれや",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1925280717"
+    },
+    "name": {
+      "label": "It’s just peak😌👌🏻🌹"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-30T07:06:03-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14853971416"
+  },
+  "title": {
+    "label": "Peak😌👌🏻"
+  },
+  "content": {
+    "label": "So peak it made my rise grow back🌹",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
