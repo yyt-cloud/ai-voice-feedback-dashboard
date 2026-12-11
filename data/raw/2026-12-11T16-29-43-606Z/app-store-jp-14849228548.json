@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1991436223"
+    },
+    "name": {
+      "label": "うーすーたーそーす"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T04:29:31-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14849228548"
+  },
+  "title": {
+    "label": "良いと思うけど、、、"
+  },
+  "content": {
+    "label": "めちゃくちゃ可愛いやついっぱい合って良いんですけど危ないやつってめっちゃ聞いた事があるのでそこらへんを安心させてほしいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
