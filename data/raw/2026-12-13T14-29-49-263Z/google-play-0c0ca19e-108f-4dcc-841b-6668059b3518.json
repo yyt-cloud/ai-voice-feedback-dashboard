@@ -1,0 +1,16 @@
+{
+  "id": "0c0ca19e-108f-4dcc-841b-6668059b3518",
+  "userName": "chandra a",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW46mmxVwuM_U_pwfmcffQJO7IwOkghuFmZ2RPXh7XQODYzt68",
+  "date": "2026-12-12T04:33:30.376Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=0c0ca19e-108f-4dcc-841b-6668059b3518",
+  "title": null,
+  "text": "Since the latest update, the microphone stays ON after dictation ends. The green mic indicator never goes away, and Android shows Wispr Flow as the app using it. Force stop doesn't help; it returns after the next dictation. Mic permission is allowed (needed for the bubble). It worked perfectly before this update. This is a serious privacy issue, please fix it urgently. Will update my rating once fixed.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 1,
+  "criterias": []
+}

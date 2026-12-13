@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1196887195"
+    },
+    "name": {
+      "label": "あいうえおかきくけこさしすせそたちつえとにぬね（む、とそえ？"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T08:48:57-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14829296948"
+  },
+  "title": {
+    "label": "、"
+  },
+  "content": {
+    "label": "予測変換が終わってる",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

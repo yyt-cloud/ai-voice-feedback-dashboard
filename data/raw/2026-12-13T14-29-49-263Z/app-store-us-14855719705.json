@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id276187303"
+    },
+    "name": {
+      "label": "Disappointed Karl"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-30T16:13:47-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14855719705"
+  },
+  "title": {
+    "label": "Anyone else seeing bugs on v2.0.5 + iOS 27.2.1?"
+  },
+  "content": {
+    "label": "I am a paying Flow Pro subscriber and normally love Wispr Flow, so I wanted to ask if anyone else running Wispr Flow 2.0.5 (build 7240) on iOS 27.2.1 is running into serious audio and microphone bugs with the keyboard lately?\n\nSince the recent keyboard update (where the full Dynamic Island Live Activity disappeared in favor of just the orange mic dot), I am seeing several issues even after a full delete, reboot, and fresh reinstall:\n- Hitting dictate on the Flow keyboard immediately pauses background audio (Apple Music, YouTube Music, etc.), even on the iPhone speaker with Bluetooth completely off.\n- The keyboard ignores the \"Built-in mic\" toggle and forces AirPods into hands-free mic mode anyway, while showing up as \"Unknown\" in Control Center.\n- Periodically while dictating, the iOS system dictation/mic chime rapidly fires on and off in quick succession, even though Apple keyboard dictation and Flow interaction sounds are both turned off.\n\nSupport confirmed they are looking into 2.0.5 issues, so I am curious if other iOS 27.2.1 users are experiencing this same combination—especially the rapid-fire mic chimes—and will happily bump my rating back up once a fix ships.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

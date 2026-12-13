@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id334449112"
+    },
+    "name": {
+      "label": "my-nority"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T04:40:25-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14857720602"
+  },
+  "title": {
+    "label": "素晴らしい👏"
+  },
+  "content": {
+    "label": "いつもSimejiの絵文字を使っておりますが、必ず相手が驚き感動するのが楽しみです(*´艸`)\nありがとうございます😭",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

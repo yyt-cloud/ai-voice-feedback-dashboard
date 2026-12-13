@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1833322509"
+    },
+    "name": {
+      "label": "中船木にゃんこ大戦争"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-22T18:19:41-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14822935295"
+  },
+  "title": {
+    "label": "最高のSimeji👍😭"
+  },
+  "content": {
+    "label": "(( ˆО^)/))ﾉ彡このアイデアめっちゃ可愛い☆゜’・:*ヾ(≧▽≦*)o是非お試しあれ～♪#SimejiAI",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

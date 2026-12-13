@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1651305281"
+    },
+    "name": {
+      "label": "ෆ‪すずねこෆ‪"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-28T04:13:22-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14844934521"
+  },
+  "title": {
+    "label": "困ってます"
+  },
+  "content": {
+    "label": "Simeji部でのネッ友さんに私がメンションされているなどの一部の投稿が、ネッ友さんの投稿一覧に出てきません🥲。メンションされた投稿は自分の通知🔔の部分から見れるのでまだ良いのですが、その通知を消してしまったり🗑👋🏻、メンションされていない投稿をネッ友さんに「メンション忘れたけど、見てきて欲しい！😆」と言われたときは、どうしても見れないのでとても困ります。🥵💦💦💦💦\n通知のところから、メンションされているけど、表示されない投稿の投稿された日付や時間を確認して、投稿一覧からその日付に遡ってみたりは何度もしていますが、確実に出てきません😣。それに、その投稿者であるネッ友さんに投稿を消していないか聞いてみました😥が、消してないと言われました。どうか、このバグ？をなおして頂きたいです……。🙇🏻",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

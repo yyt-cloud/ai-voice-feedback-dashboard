@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1891341612"
+    },
+    "name": {
+      "label": "Lucan Devaya"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T10:25:17-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14837800622"
+  },
+  "title": {
+    "label": "Very intuitive and powerful app"
+  },
+  "content": {
+    "label": "I'm actually using the app right now to write this review, and I'm on my mobile phone. I love it. I love it even more on my Mac desktop. However, it's still slightly glitchy, but other than that, it knows the appropriate way to use punctuation, capitalization, spacing. Everything is just really freaking nice.\n\nI do a lot of speech-to-text, whether I'm using AI apps or other things, and this is a life and game changer. And to me, it's actually much better than any of the native speech-to-text features inside of any of those other apps, and it integrates into everything. It autocorrects in a meaningful way, like it catches your mess-ups. If you need to backtrack a little bit, it'll take that out and keep what you actually meant to say, even when it comes to your style of talking, whether casual, formal, very relaxed, whatever. It's got something for everybody.\n\nI would give it 5, but that's just for the glitchiness and some of the bugs. I give it a strong 4.5 stars.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

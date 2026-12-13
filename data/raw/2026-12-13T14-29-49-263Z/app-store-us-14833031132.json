@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1373560938"
+    },
+    "name": {
+      "label": "Let’s see if this one works"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-25T07:03:29-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14833031132"
+  },
+  "title": {
+    "label": "Good but…"
+  },
+  "content": {
+    "label": "I love the functionality of the dictation but the use interface needs work. In an ideal world you could just replace iPhone’s dictation button with a Wispr one but if I have to use the Wispr keyboard to use its dictation I need a keyboard that works as well as the Apple one. Swipe typing is essential to that.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

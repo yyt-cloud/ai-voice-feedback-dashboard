@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1092656789"
+    },
+    "name": {
+      "label": "Dark959real"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T08:23:48-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14850052713"
+  },
+  "title": {
+    "label": "Great and amazing app! I'll never go back to regular typing."
+  },
+  "content": {
+    "label": "Best app I've tried. I've saved so much time typing emails, messages, and paragraphs for school just because I downloaded this one app. Highly recommend.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
