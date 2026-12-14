@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1727058764"
+    },
+    "name": {
+      "label": "ᑕᕼOᑕOᒪᗩTᗴ ꒦꒷"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-22T18:59:20-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14823037072"
+  },
+  "title": {
+    "label": "あの"
+  },
+  "content": {
+    "label": "キーボードからSimeji部を開いてお気に入りに登録する時スマホでやった場合なんかお気に入りを押す時デフォルメのキーボードに戻ってしまったりしてお気に入りに登録できません…10回ほど押したらできるんですが…そこを改善して欲しいです、あと、Simeji部での荒らしなどが多すぎます。治安がどんどん悪くなっています。良くない投稿じゃなくても通報という機能を連打したら消せるのはどうにかして欲しいです。あと連続投稿も3回まで、とかにしてもらえたらありがたいです。その理由はタグ荒らしなどが沢山いるからです。あとAndroidじゃなくてもブロックはできるようにして欲しいです。あと名前検索の時絵文字を打てるようにしてください…",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

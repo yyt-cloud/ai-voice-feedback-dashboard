@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1683688124"
+    },
+    "name": {
+      "label": "￼Katseye!!!!"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-25T15:00:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14834563927"
+  },
+  "title": {
+    "label": "Wispr Flow is amazing!"
+  },
+  "content": {
+    "label": "Wispr Flow actually helps me with my commas and everything. Wispr Flow is actually the greatest app that I ever had!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

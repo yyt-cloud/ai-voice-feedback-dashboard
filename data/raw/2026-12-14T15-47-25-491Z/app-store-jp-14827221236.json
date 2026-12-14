@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1948844042"
+    },
+    "name": {
+      "label": "匿名チャンくん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-23T20:38:27-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14827221236"
+  },
+  "title": {
+    "label": "楽しい"
+  },
+  "content": {
+    "label": "普通に自分で作れるのもいいし、絵文字可愛い。文字可愛いのも選べるのもいいね。個人的大優勝。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

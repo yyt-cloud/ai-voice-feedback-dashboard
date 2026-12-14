@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id297621714"
+    },
+    "name": {
+      "label": "Clandry75"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T06:33:14-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14841051358"
+  },
+  "title": {
+    "label": "Awesome, Awesome!"
+  },
+  "content": {
+    "label": "Wispr Flow has really updated my production on the iPad, iPhone, and the computer. I find it is well worth the money.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
