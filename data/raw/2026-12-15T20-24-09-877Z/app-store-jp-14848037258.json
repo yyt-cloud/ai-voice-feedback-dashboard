@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1996458840"
+    },
+    "name": {
+      "label": "エッホエッホエッホ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-28T20:46:49-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14848037258"
+  },
+  "title": {
+    "label": "すごくいい"
+  },
+  "content": {
+    "label": "キーボードの着せ替えもできるし絵文字とかもあるからテンション⤴️⤴️⤴️⤴️⤴️本気（マジ）最高",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

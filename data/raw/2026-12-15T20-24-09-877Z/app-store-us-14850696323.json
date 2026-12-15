@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1960585098"
+    },
+    "name": {
+      "label": "Henrytaylor2267"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T11:28:38-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14850696323"
+  },
+  "title": {
+    "label": "Good"
+  },
+  "content": {
+    "label": "I tried to get a word wrong it would not let me that is a good thing",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

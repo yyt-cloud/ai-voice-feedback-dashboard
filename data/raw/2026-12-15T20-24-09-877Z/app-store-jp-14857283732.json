@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1980669788"
+    },
+    "name": {
+      "label": "冬が一番好き！"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T02:16:10-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7"
+  },
+  "id": {
+    "label": "14857283732"
+  },
+  "title": {
+    "label": "使いやすさと嬉しさ"
+  },
+  "content": {
+    "label": "まず嬉しさで言うと、横向きでも使えるのと、普通にデザインが神ってるんですね？このてんさいたちは一体誰なのか笑季節の時期に合わせてできるのがいいですね！\nそして使いやすさに変わると、音とかも全然いいので問題はないのですが、たまに押しているところに反応しなくて他のところに行ってしまうのでご確認をお願いしたいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

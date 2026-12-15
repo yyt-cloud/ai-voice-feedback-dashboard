@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id128310716"
+    },
+    "name": {
+      "label": "Farfitnugan"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-30T09:57:32-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14854575534"
+  },
+  "title": {
+    "label": "Best voice transcription there is."
+  },
+  "content": {
+    "label": "Right now, I'm leaving this review while wearing a set of AirPods and sitting in a car dealership. I haven't had to vocalize punctuation or proper grammar, and what you're seeing right now is exactly what was transcribed from me simply speaking it. I just double-checked the grammar, spelling, and punctuation, and it was flawless. This completely changes the way that I work with my phone, and I couldn't recommend it more.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

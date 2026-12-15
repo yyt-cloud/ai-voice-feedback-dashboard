@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1365576563"
+    },
+    "name": {
+      "label": "IlirMC"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T17:13:51-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.4"
+  },
+  "id": {
+    "label": "14830796450"
+  },
+  "title": {
+    "label": "The best for what I'm doing"
+  },
+  "content": {
+    "label": "The thing I like about the Wispr Flow is the accuracy. I hate going back and doing correction on my text.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
