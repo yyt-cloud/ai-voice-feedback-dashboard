@@ -1,0 +1,29 @@
+{
+  "id": "6076bf11-9c8f-4a65-8711-f52d6c62dd9a",
+  "userName": "Internet Lord",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVBLaLKeaM0k5c49eVT5UeIRvmpX3AyGLLiXtI6B-oMOSgMNN7W",
+  "date": "2026-12-10T08:00:09.176Z",
+  "score": 3,
+  "scoreText": "3",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=6076bf11-9c8f-4a65-8711-f52d6c62dd9a",
+  "title": null,
+  "text": "good",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 3
+    }
+  ]
+}

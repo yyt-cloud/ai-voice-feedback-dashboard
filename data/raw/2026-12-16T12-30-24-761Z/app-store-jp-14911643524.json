@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2001022073"
+    },
+    "name": {
+      "label": "#honoka8☆3"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-14T04:06:05-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14911643524"
+  },
+  "title": {
+    "label": "可愛いキーボードいっぱい(๑♡∀♡๑)"
+  },
+  "content": {
+    "label": "マジで嬉しい(♥ó㉨ò)ﾉ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "61241450-c1ad-4b99-b56e-3d0f98a288ad",
+  "userName": "Zahar Sohraby",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWh57DTrL0irHA-OoMbe_azc6A4ShzTsTNIWV18w2jJPG8F09A",
+  "date": "2026-12-13T10:00:18.460Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=61241450-c1ad-4b99-b56e-3d0f98a288ad",
+  "title": null,
+  "text": "good",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 1
+    }
+  ]
+}
