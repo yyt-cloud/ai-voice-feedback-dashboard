@@ -1,0 +1,29 @@
+{
+  "id": "61991e13-a13b-4c11-a483-703b3c9427b6",
+  "userName": "vijaya lakshmi",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocK_PLsJ0NP5DGsrVzvfJYBKvTTA5LtJV5Y5f3iMorTMAHLVKA=mo",
+  "date": "2026-12-16T16:18:42.174Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=61991e13-a13b-4c11-a483-703b3c9427b6",
+  "title": null,
+  "text": "no good",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 1
+    }
+  ]
+}
