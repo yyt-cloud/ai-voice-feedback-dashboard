@@ -1,0 +1,29 @@
+{
+  "id": "680d2088-e6c9-48dc-b94f-f73bb00cdc74",
+  "userName": "Noble Tunnell",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWhAsFOkq-WlB4iE2qZ3O35R5xnghI0FEd1plRvswLKyKykWGE",
+  "date": "2026-12-16T01:54:45.228Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=680d2088-e6c9-48dc-b94f-f73bb00cdc74",
+  "title": null,
+  "text": "Wispr Flow is the best. I can say whatever I want and it writes it down perfectly. So many languages, it's so good. I recommend it: 5 stars.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}
