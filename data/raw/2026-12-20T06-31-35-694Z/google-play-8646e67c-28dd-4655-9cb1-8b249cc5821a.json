@@ -1,0 +1,29 @@
+{
+  "id": "8646e67c-28dd-4655-9cb1-8b249cc5821a",
+  "userName": "april joy Ecaldre",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocKMSjxqcOtqzHAhJigFYHxy0h00vjg_vXhypbLRIHXJU5OB8g=mo",
+  "date": "2026-12-16T10:21:18.877Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8646e67c-28dd-4655-9cb1-8b249cc5821a",
+  "title": null,
+  "text": "she's like... dumb as pooshit",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 2,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 2
+    }
+  ]
+}

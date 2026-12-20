@@ -1,0 +1,29 @@
+{
+  "id": "2a61b895-fb4e-4b72-8e45-009166e7f3b3",
+  "userName": "Christopher Thomas",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUl4tSJZ1Sqa99uqOLacsr_5HVEiHPuvHU2LjGnWq6iCGjpH-u8",
+  "date": "2026-12-15T14:32:39.222Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=2a61b895-fb4e-4b72-8e45-009166e7f3b3",
+  "title": null,
+  "text": "Super easy to use. Thus far, haven't run into any paywall nonsense. Again, it does what it says it's going to do. Awesome, awesome app!",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}
