@@ -1,0 +1,29 @@
+{
+  "id": "bce4713d-a18f-4707-b73d-dcd92ce1a3bb",
+  "userName": "Mohammad Shabir Azizi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjU5rG8Id5Ip5QlxkUOV_fu-6l4WvE5Flxw0rXtoFL1nqRFHJU8",
+  "date": "2026-12-15T16:24:25.190Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=bce4713d-a18f-4707-b73d-dcd92ce1a3bb",
+  "title": null,
+  "text": "Literally amazing. I am literally writing this right now using Wispr Flow. It's such a game changer. You need to try it or else your missing out. oh yeah and no adds😄",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dda32298-80ec-4e04-9275-9a6c3867c3c9",
+  "userName": "Rathod Ravi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWr5jacXDce50kNRlwP2Nuebu7mrO8arhrDHdUpigfXxngSHRMX",
+  "date": "2026-12-16T11:46:37.680Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=dda32298-80ec-4e04-9275-9a6c3867c3c9",
+  "title": null,
+  "text": "Excellent app. I'm talking very nicely, but it's the first day. It's very good, but there's a problem. You need to fix this issue about the misleading translation.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.0",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}
