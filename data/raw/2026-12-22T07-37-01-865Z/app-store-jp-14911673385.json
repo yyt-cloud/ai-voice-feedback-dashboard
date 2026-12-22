@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2002237314"
+    },
+    "name": {
+      "label": "くるるぎにゃん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-14T04:15:41-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14911673385"
+  },
+  "title": {
+    "label": "希望"
+  },
+  "content": {
+    "label": "クリップボードの保存もっと増やして欲しい😭",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

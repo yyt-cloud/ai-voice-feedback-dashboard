@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1999238242"
+    },
+    "name": {
+      "label": "るな🎀🫧🎧"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T23:46:55-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14910992798"
+  },
+  "title": {
+    "label": "神ってら!"
+  },
+  "content": {
+    "label": "まーじで良き!参考にできなくて申し訳ないです…ჱ̒^ ̳  ̫  ̳^💫⭐︎",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

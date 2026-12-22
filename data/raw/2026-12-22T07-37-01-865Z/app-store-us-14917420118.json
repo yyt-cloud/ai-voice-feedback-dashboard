@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id121445308"
+    },
+    "name": {
+      "label": "James Buc"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T12:38:01-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14917420118"
+  },
+  "title": {
+    "label": "Great product!"
+  },
+  "content": {
+    "label": "I've been using Wispr Flow for a week, and I have absolutely loved it and am slightly addicted! I highly recommend it and the experience I've had.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

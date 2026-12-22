@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1542103676"
+    },
+    "name": {
+      "label": "〇△□♡☆"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-24T05:01:34-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14828488528"
+  },
+  "title": {
+    "label": "かわいい"
+  },
+  "content": {
+    "label": "キーボードもそうなんですが、\n絵文字も！\n連発コメも可愛いんですよ！\nSimeji部で投稿を見たり\n投稿をしたりもできる✨\n楽しいからやれる人はやるのをおすすめ！\nでも、VIPになってないと\n広告を見たりしないと可愛いキーボードが貰えないんですよ(´・ω・｀)\n昔は無料だったのに。。。\n自分でも作れるけど\n有料パーツがあるのと、（広告で無料）\nSimeji部の\n変なイラスト？は\nあまりいい所じゃないです\n文セも良くないです\nAIイラストが急上昇に乗っているのが不思議です😱\nでも一応オススメします",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

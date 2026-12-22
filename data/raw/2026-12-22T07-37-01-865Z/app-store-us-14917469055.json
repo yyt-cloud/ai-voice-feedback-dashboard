@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id678486289"
+    },
+    "name": {
+      "label": "JP the wise game dev"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T12:54:41-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14917469055"
+  },
+  "title": {
+    "label": "Best dictation app ever"
+  },
+  "content": {
+    "label": "This proves that iPhone dictation and everything else is not bad because better is not possible. It's just bad because it's bad. Wispr Flow is well. I don't ever write reviews for apps but this is the closest an app has ever come to changing my life. Using in conjunction with Claude or AI of your choice. 10,000 stars. By the way I wrote this review with Wispr Flow and didn't have to change a thing.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

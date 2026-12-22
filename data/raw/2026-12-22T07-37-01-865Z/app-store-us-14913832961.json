@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1373908155"
+    },
+    "name": {
+      "label": "¿•?"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-14T15:42:36-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14913832961"
+  },
+  "title": {
+    "label": "The fix to iOS's bad dictation"
+  },
+  "content": {
+    "label": "Genuinely such a good app, I've had no issues with it and it is very useful and as good as they claim. Would definitely recommend.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

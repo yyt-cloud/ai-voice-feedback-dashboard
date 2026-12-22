@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id992204544"
+    },
+    "name": {
+      "label": "NiceKlouds"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T16:18:01-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.0.5"
+  },
+  "id": {
+    "label": "14851551803"
+  },
+  "title": {
+    "label": "Since Apple Screwed Up"
+  },
+  "content": {
+    "label": "This is an amazing replacement with the new iOS update. It was throwing punctuation everywhere I didn't need it or want it and it was cutting the microphone off short during dictation with this app. I don't even need to say the punctuation. I can screw up a complete sentence and it'll fix it for me, and I can have a longer pause than usual and it won't cut the mic",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

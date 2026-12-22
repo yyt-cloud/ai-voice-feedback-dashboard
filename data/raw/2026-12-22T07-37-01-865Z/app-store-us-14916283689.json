@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id108028098"
+    },
+    "name": {
+      "label": "chneeser"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T06:55:05-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14916283689"
+  },
+  "title": {
+    "label": "Truly useful and time-saving."
+  },
+  "content": {
+    "label": "I really like Wispr Flow. It finally unlocks the ability to dictate and talk to your phone as if you're having a personal assistant at your fingertips. And I love the fact that it has the ability to understand the content and context of your dictation and can make corrections that are surprisingly accurate.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

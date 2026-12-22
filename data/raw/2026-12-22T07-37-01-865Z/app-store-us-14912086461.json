@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id14474442"
+    },
+    "name": {
+      "label": "kickass3"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-14T06:17:41-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14912086461"
+  },
+  "title": {
+    "label": "Keyboard is a nightmare"
+  },
+  "content": {
+    "label": "I'm to bf tottpe this with theusor flow keyboard so toucan see just how bad it is\n\nWhat I was trying to say above is I'm going to type this with the Wispr Flow keyboard, so you can see just how bad it is. \n\nUntil they are able to fix the keyboard on iPhone, the app is not worth downloading. It is a complete waste of time. I have been looking on Reddit, and apparently this has been an issue for over a year. I do not understand how it takes so long to fix a keyboard. You can literally open source it.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

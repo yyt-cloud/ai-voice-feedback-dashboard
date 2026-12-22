@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1573547657"
+    },
+    "name": {
+      "label": "Brooklynn Austin"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-13T17:54:54-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14910137630"
+  },
+  "title": {
+    "label": "Great"
+  },
+  "content": {
+    "label": "Oh my gosh, he understands me so well! Every time I whisper something, it understands me, and I don't have to yell out loud like, \"Oh my gosh, why are you trying to hurt me down,\" or whatever, blah, blah, blah.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

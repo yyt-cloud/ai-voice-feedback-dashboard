@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1994249264"
+    },
+    "name": {
+      "label": "さかさまの大福"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-22T20:52:02-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14823300439"
+  },
+  "title": {
+    "label": "Simeji♡Love"
+  },
+  "content": {
+    "label": "かわいいものがいっぱいあるのに、自分でもつくれるとか最高すぎますー！！！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

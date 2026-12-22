@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id102035918"
+    },
+    "name": {
+      "label": "にくめない"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-30T04:25:57-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14853394636"
+  },
+  "title": {
+    "label": "Simeji"
+  },
+  "content": {
+    "label": "可愛いキーボードがめっちゃあったり、可愛い絵文字あるから最高です！☺️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

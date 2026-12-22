@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1228551474"
+    },
+    "name": {
+      "label": "Legalize Tomato's"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-15T15:24:28-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14917883308"
+  },
+  "title": {
+    "label": "I honestly can’t believe it"
+  },
+  "content": {
+    "label": "I have been buying dictation programs going back to the first ones that came out. They always promise to be able to do dictation and add words and then they slaughtered the most basic words and write things that you never even said… so I honestly expected this to be the same\n\nI can honestly say I’m super happy and impressed with this program. It doesn’t matter if I’m using the phone like or one of my headset mics if I’m in the car with the window blasting air inside or I’m out in the wind on a job site with air compressors, and stuff going around me I can talk to whisper and it’s still continues to hear everything that I say without issue and record accordingly it’s truly a blessing",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

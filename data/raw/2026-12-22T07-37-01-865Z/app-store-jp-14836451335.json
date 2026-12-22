@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1928763950"
+    },
+    "name": {
+      "label": "平凡な日々に暇してます"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-26T03:45:30-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14836451335"
+  },
+  "title": {
+    "label": "楽しい(≧∇≦)"
+  },
+  "content": {
+    "label": "個人情報がバレるって本当ですか？(嘘だと信じています)念の為電話番号なの情報はSimejiで打たないようにしています。でも自分のオリジナルのキーボードを作れてとても楽しいです！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}
