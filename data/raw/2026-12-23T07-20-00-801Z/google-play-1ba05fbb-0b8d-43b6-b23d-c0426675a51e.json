@@ -1,0 +1,29 @@
+{
+  "id": "1ba05fbb-0b8d-43b6-b23d-c0426675a51e",
+  "userName": "あいりん",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXJuy5oA54LrJYFS2ur1MSO0q2DBZGBW-XSBke73SUQWDhK3UOR",
+  "date": "2026-12-07T12:45:31.200Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=1ba05fbb-0b8d-43b6-b23d-c0426675a51e",
+  "title": null,
+  "text": "キーボード以外にYouTube見たいに投稿ができますが、悪口や暴言を吐く方がいます。 あまりおすすめしません。",
+  "replyDate": "2026-12-17T10:21:02.590Z",
+  "replyText": "レビューをお寄せいただきありがとうございます。Simeji部内で悪口や暴言にあたる投稿を目にされたとのこと、不快な思いをさせてしまい申し訳ございません。\n\n規約違反と思われるユーザーや投稿は、以下の方法でご報告いただけます。\nAndroid：ユーザーのプロフィールページ右上の「…」→「このユーザーを通報」または「このユーザーをブロック」／投稿は右上の下向き矢印→「この投稿を通報」／コメントは左にスワイプして「通報」\nご報告いただいた内容は運営側で確認・審査を行います。安心してご利用いただけるよう、監視・審査体制の強化に努めてまいります。なお、審査の結果や対応内容は個別にお知らせしておりませんので、あらかじめご了承ください",
+  "version": "23.8",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 1
+    }
+  ]
+}
