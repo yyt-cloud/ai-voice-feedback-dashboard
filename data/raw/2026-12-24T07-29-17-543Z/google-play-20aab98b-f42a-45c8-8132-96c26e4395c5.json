@@ -1,0 +1,29 @@
+{
+  "id": "20aab98b-f42a-45c8-8132-96c26e4395c5",
+  "userName": "Robin Rasmussen",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJHsIwkjFTtBsoVWL57WvHM31AF68wnzjC73uh24-JFtuqgsg=mo",
+  "date": "2026-12-23T01:15:34.872Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=20aab98b-f42a-45c8-8132-96c26e4395c5",
+  "title": null,
+  "text": "did not work. Will uninstall.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    }
+  ]
+}
