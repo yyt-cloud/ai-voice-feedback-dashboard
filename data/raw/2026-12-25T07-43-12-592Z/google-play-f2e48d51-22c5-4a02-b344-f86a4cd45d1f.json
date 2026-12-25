@@ -1,0 +1,29 @@
+{
+  "id": "f2e48d51-22c5-4a02-b344-f86a4cd45d1f",
+  "userName": "Jamie C (Technical Trader)",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVVAI2dLUcY9HAp0x3mnJ8PNm5GZ5WThOFBWGFe3ii4GoRB7yOoXg",
+  "date": "2026-12-23T15:01:06.876Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f2e48d51-22c5-4a02-b344-f86a4cd45d1f",
+  "title": null,
+  "text": "Google voice does it free from android navigation bar. so I cannot recommend this app as its £12 per month.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    }
+  ]
+}
