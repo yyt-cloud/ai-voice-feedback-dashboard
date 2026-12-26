@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2006029903"
+    },
+    "name": {
+      "label": "𝐫𝐢𝐧にゃ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T02:53:59-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14952531043"
+  },
+  "title": {
+    "label": "いいけど…"
+  },
+  "content": {
+    "label": "いい所〇\n悪い所●\n\n〇キーボードも可愛い((o(｡･ω･｡)o))絵文字も大量で最高\n\n●AIに話していたらLv2になろうって来るから課金したくない人もいるから控えて欲しいなーって思ってます( *´꒳`*)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

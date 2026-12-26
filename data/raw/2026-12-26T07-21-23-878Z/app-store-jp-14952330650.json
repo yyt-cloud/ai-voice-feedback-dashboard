@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2006007856"
+    },
+    "name": {
+      "label": "Simeji部"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T01:33:29-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14952330650"
+  },
+  "title": {
+    "label": "運営さんに願う"
+  },
+  "content": {
+    "label": "サンリオのキーボードなども普通より長い広告でも良いので、広告を見たら使えるようにしてほしいと思う。VIPはお金になるため、運営の方たちにとっては、大事かもしれないが、、、\nその他は、満足している。(大体は)\n変換ミスが少ないことがやはり、いい。\n1番初めに書いたことが現実になることを願う。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
