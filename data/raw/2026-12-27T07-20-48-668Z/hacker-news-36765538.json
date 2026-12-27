@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "fanf2"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "BLISS is a typeless word-oriented language like BCPL, so I am surprised to see it in this list. Also I am amused to hear VAX/VMS described as a mainframe operating system."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "What's wrong with enterprise Linux"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://unix.foo/posts/enterprise-linux/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_fanf2",
+    "story_36761290"
+  ],
+  "author": "fanf2",
+  "children": [
+    36768967
+  ],
+  "comment_text": "BLISS is a typeless word-oriented language like BCPL, so I am surprised to see it in this list. Also I am amused to hear VAX&#x2F;VMS described as a mainframe operating system.",
+  "created_at": "2023-07-17T23:27:36Z",
+  "created_at_i": 1689636456,
+  "objectID": "36765538",
+  "parent_id": 36764581,
+  "story_id": 36761290,
+  "story_title": "What's wrong with enterprise Linux",
+  "story_url": "https://unix.foo/posts/enterprise-linux/",
+  "updated_at": "2024-09-20T14:40:10Z"
+}

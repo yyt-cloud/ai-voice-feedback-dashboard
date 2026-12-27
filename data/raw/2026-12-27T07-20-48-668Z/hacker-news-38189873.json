@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "vidarh"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I couldn't imagine using Forth for all of my programming, but personally I quite like the thought of underpinning a more complex system or language with a small language like a Forth or Scheme, or just something borrowing key elements. Use them to shape the basic structures at a level where they excel, and then put one or more other options on top, and interfacing with a layer far more pleasant than a bare machine.<p>E.g. for my experimental long-languishing Ruby compiler I bootstrapped a tiny typeless s-expression based language - not a lisp/scheme, just borrowed some syntax - to let me &quot;escape&quot; the warm embrace of  Ruby to bootstrap the basics. It wasn't very carefully planned, and there are many things I'd like to change when I get time to play with that project again (it's been literally years, but it's not forgotten), but that aspect is part I still like, though I might like to change parts of that low-level language too."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Tumble Forth"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "http://tumbleforth.hardcoded.net/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_vidarh",
+    "story_38184539"
+  ],
+  "author": "vidarh",
+  "comment_text": "I couldn&#x27;t imagine using Forth for all of my programming, but personally I quite like the thought of underpinning a more complex system or language with a small language like a Forth or Scheme, or just something borrowing key elements. Use them to shape the basic structures at a level where they excel, and then put one or more other options on top, and interfacing with a layer far more pleasant than a bare machine.<p>E.g. for my experimental long-languishing Ruby compiler I bootstrapped a tiny typeless s-expression based language - not a lisp&#x2F;scheme, just borrowed some syntax - to let me &quot;escape&quot; the warm embrace of  Ruby to bootstrap the basics. It wasn&#x27;t very carefully planned, and there are many things I&#x27;d like to change when I get time to play with that project again (it&#x27;s been literally years, but it&#x27;s not forgotten), but that aspect is part I still like, though I might like to change parts of that low-level language too.",
+  "created_at": "2023-11-08T13:12:50Z",
+  "created_at_i": 1699449170,
+  "objectID": "38189873",
+  "parent_id": 38188215,
+  "story_id": 38184539,
+  "story_title": "Tumble Forth",
+  "story_url": "http://tumbleforth.hardcoded.net/",
+  "updated_at": "2024-09-20T15:41:24Z"
+}

@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "alexisread"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I think for most people the learning curve is steeper with tacit languages, mainly as you have to hold the stack/array state in your head.\nMathematicians will probably find it familiar, and as-per forth you could annotate with some sort of stack diagram for an aide memoire.<p>If you're looking for something more understandable, rebol syntax is phenomenal.\nIt's a concatenative prefixRL language like Uiua (forth is postfixLR), which you can use like a stack or array language by passing the stack/array as the far-right operand.\n<a href=\"http://blog.hostilefork.com/rebol-vs-lisp-macros/\" rel=\"nofollow noreferrer\">http://blog.hostilefork.com/rebol-vs-lisp-macros/</a><p>Furthermore it handles types and has (declarative) scoping unlike say forth which is typeless (panmorphic) and global.<p>The idea with rebol, similar to Joy, is that operations-on-a-stack is analagous to passing-mutable-stack-to-function so you get tacit programming with both approaches. PrefixRL allows more of a lispy feel, especially when combined with blocks."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Uiua: A minimal stack-based, array-based language"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.uiua.org/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_alexisread",
+    "story_37673127"
+  ],
+  "author": "alexisread",
+  "comment_text": "I think for most people the learning curve is steeper with tacit languages, mainly as you have to hold the stack&#x2F;array state in your head.\nMathematicians will probably find it familiar, and as-per forth you could annotate with some sort of stack diagram for an aide memoire.<p>If you&#x27;re looking for something more understandable, rebol syntax is phenomenal.\nIt&#x27;s a concatenative prefixRL language like Uiua (forth is postfixLR), which you can use like a stack or array language by passing the stack&#x2F;array as the far-right operand.\n<a href=\"http:&#x2F;&#x2F;blog.hostilefork.com&#x2F;rebol-vs-lisp-macros&#x2F;\" rel=\"nofollow noreferrer\">http:&#x2F;&#x2F;blog.hostilefork.com&#x2F;rebol-vs-lisp-macros&#x2F;</a><p>Furthermore it handles types and has (declarative) scoping unlike say forth which is typeless (panmorphic) and global.<p>The idea with rebol, similar to Joy, is that operations-on-a-stack is analagous to passing-mutable-stack-to-function so you get tacit programming with both approaches. PrefixRL allows more of a lispy feel, especially when combined with blocks.",
+  "created_at": "2023-09-27T22:12:22Z",
+  "created_at_i": 1695852742,
+  "objectID": "37682115",
+  "parent_id": 37680872,
+  "story_id": 37673127,
+  "story_title": "Uiua: A minimal stack-based, array-based language",
+  "story_url": "https://www.uiua.org/",
+  "updated_at": "2024-09-20T15:16:46Z"
+}

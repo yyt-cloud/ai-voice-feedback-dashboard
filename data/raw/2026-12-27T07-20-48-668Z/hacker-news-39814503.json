@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "samsquire"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Thank you for this post, very interesting.<p>Parallelism and async and multithreading is my hobby.<p>I think nodejs and browsers made typeless but coloured async easily digested and understood by everyone. Promises for example.<p>The libuv event loop used by nodejs is powerful for single threaded IO scalability, but I am looking for something that is multicore and scalable.<p>I like thread-per-core architectures.<p>The code written to an architecture has a high overhead in terms of mental understandability to new colleagues and barrier to transform it. Refactoring Postgres multiprocess implementation or nginx's worker model, it would be a major effort and undertaking. Firefox did a lot of work with Electrolysis Quantum to make it multiprocess.<p>I was yesterday and recently trying to implement a lockfree work queue that any thread can pick up work and &quot;steal&quot; work from other threads.<p>I have a multithreaded runtime I am building in C which is a &quot;phaser&quot;, it does synchronization in bulk. So rather than mutexes, you have mailboxes which are queues."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Why choose async/await over threads?"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://notgull.net/why-not-threads/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_samsquire",
+    "story_39812969"
+  ],
+  "author": "samsquire",
+  "comment_text": "Thank you for this post, very interesting.<p>Parallelism and async and multithreading is my hobby.<p>I think nodejs and browsers made typeless but coloured async easily digested and understood by everyone. Promises for example.<p>The libuv event loop used by nodejs is powerful for single threaded IO scalability, but I am looking for something that is multicore and scalable.<p>I like thread-per-core architectures.<p>The code written to an architecture has a high overhead in terms of mental understandability to new colleagues and barrier to transform it. Refactoring Postgres multiprocess implementation or nginx&#x27;s worker model, it would be a major effort and undertaking. Firefox did a lot of work with Electrolysis Quantum to make it multiprocess.<p>I was yesterday and recently trying to implement a lockfree work queue that any thread can pick up work and &quot;steal&quot; work from other threads.<p>I have a multithreaded runtime I am building in C which is a &quot;phaser&quot;, it does synchronization in bulk. So rather than mutexes, you have mailboxes which are queues.",
+  "created_at": "2024-03-25T10:28:10Z",
+  "created_at_i": 1711362490,
+  "objectID": "39814503",
+  "parent_id": 39812969,
+  "story_id": 39812969,
+  "story_title": "Why choose async/await over threads?",
+  "story_url": "https://notgull.net/why-not-threads/",
+  "updated_at": "2024-09-20T16:38:05Z"
+}

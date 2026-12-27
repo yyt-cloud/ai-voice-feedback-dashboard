@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "shreddit"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I also recently switched from javascript to typescript and noticed a clear improvement on my speed to write code. Before i had to constantly switch between files to check what i exactly passed to a function. \nBut I knew C# before so a typed language is nothing new for me.\nBut when i started with javascript exactly this “untyped” language felt like something good, it felt much less of a burden to think about the code beforehand.\nNow i look at dozens of projects which a have to be converted to typescript because I simply cannot deal with this typelessness anymore…"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "How types make hard problems easy"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://mayhul.com/posts/type-driven-design/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_shreddit",
+    "story_42464966"
+  ],
+  "author": "shreddit",
+  "comment_text": "I also recently switched from javascript to typescript and noticed a clear improvement on my speed to write code. Before i had to constantly switch between files to check what i exactly passed to a function. \nBut I knew C# before so a typed language is nothing new for me.\nBut when i started with javascript exactly this “untyped” language felt like something good, it felt much less of a burden to think about the code beforehand.\nNow i look at dozens of projects which a have to be converted to typescript because I simply cannot deal with this typelessness anymore…",
+  "created_at": "2024-12-19T22:34:54Z",
+  "created_at_i": 1734647694,
+  "objectID": "42466450",
+  "parent_id": 42464966,
+  "story_id": 42464966,
+  "story_title": "How types make hard problems easy",
+  "story_url": "https://mayhul.com/posts/type-driven-design/",
+  "updated_at": "2024-12-20T12:30:33Z"
+}

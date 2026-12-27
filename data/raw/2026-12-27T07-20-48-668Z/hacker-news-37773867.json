@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "galdosdi"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Yeah we are on the same page, lol. Practical usage isn't as sexy as diehard ideological arguments.<p>That said, what JSON corresponds to doesn't matter -- you're parsing it into a data structure that makes sense for your use case. You do not need to represent arbitrary JSON, and should not -- only valid values. So maybe that means something like<p>struct Person {<p>String name;<p>int age;<p>enum Country birthplace;<p>Map&lt;String,String&gt; other attributes;<p>}<p>I am baffled by the purists who act like this is somehow not allowed.<p>Or if you genuinely are just building a generic JSON parsing library, that's easy enough as you described. The pseudo BNF definition of JSON is simply mapped directly to sum and product types. I have worked on (very lightly) a popular java Json library (Jackson) and it was no problem...<p>Another problem is lately there are novice people whose only exposure to type systems is, of all things, typescript (or pep484 python) which is a horrible example of a practical type system because (much like pep484) it's been bolted on poorly onto an existing typeless language."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Strong static typing, a hill I'm willing to die on"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.svix.com/blog/strong-typing-hill-to-die-on/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_galdosdi",
+    "story_37764326"
+  ],
+  "author": "galdosdi",
+  "comment_text": "Yeah we are on the same page, lol. Practical usage isn&#x27;t as sexy as diehard ideological arguments.<p>That said, what JSON corresponds to doesn&#x27;t matter -- you&#x27;re parsing it into a data structure that makes sense for your use case. You do not need to represent arbitrary JSON, and should not -- only valid values. So maybe that means something like<p>struct Person {<p>String name;<p>int age;<p>enum Country birthplace;<p>Map&lt;String,String&gt; other attributes;<p>}<p>I am baffled by the purists who act like this is somehow not allowed.<p>Or if you genuinely are just building a generic JSON parsing library, that&#x27;s easy enough as you described. The pseudo BNF definition of JSON is simply mapped directly to sum and product types. I have worked on (very lightly) a popular java Json library (Jackson) and it was no problem...<p>Another problem is lately there are novice people whose only exposure to type systems is, of all things, typescript (or pep484 python) which is a horrible example of a practical type system because (much like pep484) it&#x27;s been bolted on poorly onto an existing typeless language.",
+  "created_at": "2023-10-05T01:22:26Z",
+  "created_at_i": 1696468946,
+  "objectID": "37773867",
+  "parent_id": 37773522,
+  "story_id": 37764326,
+  "story_title": "Strong static typing, a hill I'm willing to die on",
+  "story_url": "https://www.svix.com/blog/strong-typing-hill-to-die-on/",
+  "updated_at": "2024-09-20T15:18:31Z"
+}

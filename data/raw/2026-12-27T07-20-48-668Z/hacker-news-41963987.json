@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Drakim"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Five apples is not the same as five oranges, but zero apples is the same as zero oranges. After all, what would be difference between a whole bunch of nothing and another whole bunch of nothing? Zero is typeless, which makes it unique and not just another quantity."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "How the human brain contends with the strangeness of zero"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.quantamagazine.org/how-the-human-brain-contends-with-the-strangeness-of-zero-20241018/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_Drakim",
+    "story_41952953"
+  ],
+  "author": "Drakim",
+  "children": [
+    41964055
+  ],
+  "comment_text": "Five apples is not the same as five oranges, but zero apples is the same as zero oranges. After all, what would be difference between a whole bunch of nothing and another whole bunch of nothing? Zero is typeless, which makes it unique and not just another quantity.",
+  "created_at": "2024-10-27T17:06:33Z",
+  "created_at_i": 1730048793,
+  "objectID": "41963987",
+  "parent_id": 41960585,
+  "story_id": 41952953,
+  "story_title": "How the human brain contends with the strangeness of zero",
+  "story_url": "https://www.quantamagazine.org/how-the-human-brain-contends-with-the-strangeness-of-zero-20241018/",
+  "updated_at": "2024-10-28T09:58:53Z"
+}

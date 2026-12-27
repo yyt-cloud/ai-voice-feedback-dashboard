@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "FpUser"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Same here. I avoid auto in my code except iterations. Just a mental pattern. I understand that people coming from &quot;typeless&quot; languages might not like it at all, but it is like with guns. You can play with water pistol but you do not play with real guns, you follow some rules if you want it safe. Modern C++ in my opinion supplies enough features and tooling to help with making reasonably sure the rules are followed."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Will Carbon Replace C++?"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://semaphoreci.com/blog/carbon"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_FpUser",
+    "story_34957215"
+  ],
+  "author": "FpUser",
+  "children": [
+    34974359
+  ],
+  "comment_text": "Same here. I avoid auto in my code except iterations. Just a mental pattern. I understand that people coming from &quot;typeless&quot; languages might not like it at all, but it is like with guns. You can play with water pistol but you do not play with real guns, you follow some rules if you want it safe. Modern C++ in my opinion supplies enough features and tooling to help with making reasonably sure the rules are followed.",
+  "created_at": "2023-02-28T11:14:21Z",
+  "created_at_i": 1677582861,
+  "objectID": "34968069",
+  "parent_id": 34965422,
+  "story_id": 34957215,
+  "story_title": "Will Carbon Replace C++?",
+  "story_url": "https://semaphoreci.com/blog/carbon",
+  "updated_at": "2024-09-20T13:29:14Z"
+}

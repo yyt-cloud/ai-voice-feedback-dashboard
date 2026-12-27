@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id33753464"
+    },
+    "name": {
+      "label": "Quiet Signal"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T08:11:28-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14949564736"
+  },
+  "title": {
+    "label": "A Daily Essential"
+  },
+  "content": {
+    "label": "Wispr Flow has become an essential part of my daily workflow. I use it for nearly every interaction with ChatGPT. Being able to speak naturally instead of typing allows me to focus on my thoughts. It’s a genuinely useful app that saves me time every day.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

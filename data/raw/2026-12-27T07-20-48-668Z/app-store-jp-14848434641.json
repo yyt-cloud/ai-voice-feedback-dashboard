@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1679692466"
+    },
+    "name": {
+      "label": "C5H12たん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-28T23:32:30-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14848434641"
+  },
+  "title": {
+    "label": "追加して欲しいこと"
+  },
+  "content": {
+    "label": "理系の用語などをキーパッドで入力しよう思っても全然出てこず意味の分からない絵文字ばかり出てきます。なんとかなりませんか",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

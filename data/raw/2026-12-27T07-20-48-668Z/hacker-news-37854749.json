@@ -1,0 +1,45 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Traubenfuchs"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "As someone who greatly enjoyed the rigidity of SOAP/xml, which made proper architectural planning and careful deprecation mandatory, I wonder where we went so wrong. I feel like it's all connected to the impreciseness and typelessness of JavaScript. SOAP/xml to generate well defined client and server entry points in Java is how things should be done and SoapUI was a pleasure to use."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "A Journey building a fast JSON parser and full JSONPath"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.com/ohler55/ojg/blob/develop/design.md"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_Traubenfuchs",
+    "story_37854115"
+  ],
+  "author": "Traubenfuchs",
+  "children": [
+    37855474,
+    37855285,
+    37855194,
+    37855013
+  ],
+  "comment_text": "As someone who greatly enjoyed the rigidity of SOAP&#x2F;xml, which made proper architectural planning and careful deprecation mandatory, I wonder where we went so wrong. I feel like it&#x27;s all connected to the impreciseness and typelessness of JavaScript. SOAP&#x2F;xml to generate well defined client and server entry points in Java is how things should be done and SoapUI was a pleasure to use.",
+  "created_at": "2023-10-12T08:25:01Z",
+  "created_at_i": 1697099101,
+  "objectID": "37854749",
+  "parent_id": 37854633,
+  "story_id": 37854115,
+  "story_title": "A Journey building a fast JSON parser and full JSONPath",
+  "story_url": "https://github.com/ohler55/ojg/blob/develop/design.md",
+  "updated_at": "2024-09-20T15:25:16Z"
+}

@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Zambyte"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Ruby is strongly typed. Dynamic typing and inferred typing are not the same as typeless. B and Forth are examples of typeless languages."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Rails is better low code than low code"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://radanskoric.com/articles/rails-is-better-low-code-than-low-code"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_Zambyte",
+    "story_42253735"
+  ],
+  "author": "Zambyte",
+  "children": [
+    42293497
+  ],
+  "comment_text": "Ruby is strongly typed. Dynamic typing and inferred typing are not the same as typeless. B and Forth are examples of typeless languages.",
+  "created_at": "2024-12-02T04:36:32Z",
+  "created_at_i": 1733114192,
+  "objectID": "42293143",
+  "parent_id": 42290908,
+  "story_id": 42253735,
+  "story_title": "Rails is better low code than low code",
+  "story_url": "https://radanskoric.com/articles/rails-is-better-low-code-than-low-code",
+  "updated_at": "2024-12-02T12:46:54Z"
+}

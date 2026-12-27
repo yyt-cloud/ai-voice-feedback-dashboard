@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1971011574"
+    },
+    "name": {
+      "label": "おもち(ﾉ)*´꒳`*(ヾ)"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T02:02:06-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14840199097"
+  },
+  "title": {
+    "label": "めちゃ良いﾈ！"
+  },
+  "content": {
+    "label": "ずっと使うﾈ！イイﾈ！大好きﾈ！おもちの子可愛すぎﾈ！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

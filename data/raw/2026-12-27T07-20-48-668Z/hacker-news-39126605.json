@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "golergka"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; Python is more type safe due to run time type checks<p>How could Python's runtime type checks be more safe than Typescript's completive type checks? Nobody sane uses typeless Javascript for serious business logic now anyway."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Lightweight JavaScript Framework Review (For Django Developers)"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://saashammer.com/blog/lightweight-javascript-framework-review-for-django-developers/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_golergka",
+    "story_39123862"
+  ],
+  "author": "golergka",
+  "children": [
+    39128160,
+    39126627
+  ],
+  "comment_text": "&gt; Python is more type safe due to run time type checks<p>How could Python&#x27;s runtime type checks be more safe than Typescript&#x27;s completive type checks? Nobody sane uses typeless Javascript for serious business logic now anyway.",
+  "created_at": "2024-01-25T05:51:52Z",
+  "created_at_i": 1706161912,
+  "objectID": "39126605",
+  "parent_id": 39126310,
+  "story_id": 39123862,
+  "story_title": "Lightweight JavaScript Framework Review (For Django Developers)",
+  "story_url": "https://saashammer.com/blog/lightweight-javascript-framework-review-for-django-developers/",
+  "updated_at": "2024-09-20T16:12:22Z"
+}

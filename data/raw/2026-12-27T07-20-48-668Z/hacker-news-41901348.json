@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "makapuf"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Types are guidelines and strictly useful and a good thing. That said, one can wonder why languages like basic, python, scheme or php (dynamic, implicit types) have grown popular. Maybe for bad reasons but there IS an added value for implicit types. C++ (maybe even C !) has grown the auto keyword and other typed language have type inference. Which is not the same as &quot;typeless&quot; (it always is typed) but it defeats one of the &quot;double check&quot; security of types. And it's sometimes not needed (yes, if I initialize it with &quot;abc&quot; it may be a string)"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Skeptical of rewriting JavaScript tools in \"faster\" languages"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://nolanlawson.com/2024/10/20/why-im-skeptical-of-rewriting-javascript-tools-in-faster-languages/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_makapuf",
+    "story_41898603"
+  ],
+  "author": "makapuf",
+  "comment_text": "Types are guidelines and strictly useful and a good thing. That said, one can wonder why languages like basic, python, scheme or php (dynamic, implicit types) have grown popular. Maybe for bad reasons but there IS an added value for implicit types. C++ (maybe even C !) has grown the auto keyword and other typed language have type inference. Which is not the same as &quot;typeless&quot; (it always is typed) but it defeats one of the &quot;double check&quot; security of types. And it&#x27;s sometimes not needed (yes, if I initialize it with &quot;abc&quot; it may be a string)",
+  "created_at": "2024-10-21T06:47:48Z",
+  "created_at_i": 1729493268,
+  "objectID": "41901348",
+  "parent_id": 41901279,
+  "story_id": 41898603,
+  "story_title": "Skeptical of rewriting JavaScript tools in \"faster\" languages",
+  "story_url": "https://nolanlawson.com/2024/10/20/why-im-skeptical-of-rewriting-javascript-tools-in-faster-languages/",
+  "updated_at": "2024-10-22T00:20:42Z"
+}

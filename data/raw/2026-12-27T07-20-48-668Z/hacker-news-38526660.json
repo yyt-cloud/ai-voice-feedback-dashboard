@@ -1,0 +1,36 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "djaouen"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Switching to a typeless language, like Elixir lmao"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Ask HN: What are your strategies for plugging the holes in TS?"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_djaouen",
+    "story_38526629"
+  ],
+  "author": "djaouen",
+  "children": [
+    38526854
+  ],
+  "comment_text": "Switching to a typeless language, like Elixir lmao",
+  "created_at": "2023-12-05T03:15:05Z",
+  "created_at_i": 1701746105,
+  "objectID": "38526660",
+  "parent_id": 38526629,
+  "story_id": 38526629,
+  "story_title": "Ask HN: What are your strategies for plugging the holes in TS?",
+  "updated_at": "2024-09-20T15:48:11Z"
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1792240513"
+    },
+    "name": {
+      "label": "ドワァッハッハッー"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T08:39:27-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14850108961"
+  },
+  "title": {
+    "label": "機能統一してくれ"
+  },
+  "content": {
+    "label": "まず、Androidの方複数枚投稿したり見たりできるようにして欲しい。\nあとiPhoneにもブロック機能をつけて欲しい。\n\nこれはただの私欲になってしまいますが、アカウントを報告できる機能もつけて欲しいです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

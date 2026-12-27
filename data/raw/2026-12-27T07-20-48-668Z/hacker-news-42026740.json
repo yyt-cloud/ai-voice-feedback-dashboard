@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "cloverich"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "(Ruby -&gt; Rails) As one that switched into Rails after a decade of web dev, IME its the batteries included nature. You can't compare Rails to Go or Typescript. You compare Rails to language + all the standard libraries people use. The trick with Rails is _most_ of those choices are baked into the framework, so e.g. 25 rails dev's will know _mostly_ the same exact set of libraries walking in the door.<p>Personally I absolutely hate it, and regret taking a job in it. Its the first language ecosystem that made me realize yes, apparently I really do care a lot about the language(s) I work in (had prior exp in php, python, java, Go, and Typescript, and enjoyed most of them). But I wouldn't knock anyone for using it, especially if they can hire experienced teammates in it or generally find the approach (typeless, convention over configuration) appealing. It's definitely a great choice for a web product if the team(s) will stick with it over time. I'd happily manage a team using it at this point, I just don't want to write it anymore."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Rewrite It in Rails"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://dirkjonker.bearblog.dev/rewrite-it-in-rails/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_cloverich",
+    "story_42024246"
+  ],
+  "author": "cloverich",
+  "comment_text": "(Ruby -&gt; Rails) As one that switched into Rails after a decade of web dev, IME its the batteries included nature. You can&#x27;t compare Rails to Go or Typescript. You compare Rails to language + all the standard libraries people use. The trick with Rails is _most_ of those choices are baked into the framework, so e.g. 25 rails dev&#x27;s will know _mostly_ the same exact set of libraries walking in the door.<p>Personally I absolutely hate it, and regret taking a job in it. Its the first language ecosystem that made me realize yes, apparently I really do care a lot about the language(s) I work in (had prior exp in php, python, java, Go, and Typescript, and enjoyed most of them). But I wouldn&#x27;t knock anyone for using it, especially if they can hire experienced teammates in it or generally find the approach (typeless, convention over configuration) appealing. It&#x27;s definitely a great choice for a web product if the team(s) will stick with it over time. I&#x27;d happily manage a team using it at this point, I just don&#x27;t want to write it anymore.",
+  "created_at": "2024-11-02T14:54:31Z",
+  "created_at_i": 1730559271,
+  "objectID": "42026740",
+  "parent_id": 42026445,
+  "story_id": 42024246,
+  "story_title": "Rewrite It in Rails",
+  "story_url": "https://dirkjonker.bearblog.dev/rewrite-it-in-rails/",
+  "updated_at": "2024-11-05T01:22:39Z"
+}

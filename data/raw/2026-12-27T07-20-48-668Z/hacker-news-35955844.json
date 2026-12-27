@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "kazinator"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I think it's a fine design. Obviously, the C++ people who invented<p><pre><code>  virtual void fun() = 0;\n</code></pre>\nwere blind to whatever mistake it embodies.<p>When I gained the proper understanding that 0 is a null pointer constant, I immediatelly stopped using NULL. It's so much nicer.<p>- It works fine in a typeless language in which every value is a machine word, and integers and the null pointer share exactly the same representation.<p>- It works fine in a strongly typed language, where context indicates what zero means, even in the context of different types of different sizes and representations.<p>Unfortunately C (and also C++) contains some untyped areas, like variadic argument lists.<p>I would have designed it differently: only the token 0 would have the special overloaded meaning, and not all constant zero-valued expressions of any integer type. So (0 + 0) would not be a null pointer.<p>In unsafe contexts, the use of a 0 token would be diagnosed.<p><pre><code>   printf(&quot;...&quot;, ... 0, ...); // diagnosed\n\n   printf(&quot;...&quot;, ... 0L, ...); // not diagnosed: argument of long type\n\n   printf(&quot;...&quot;, ... 0 + 0, ...); // not diagnosed: argument of int type\n\n   printf(&quot;...&quot;, ... (void *) 0, ...); // not diagnosed: null pointer of (void *) type.\n</code></pre>\nI think I would also not have the hexadecimal or octal zero tokens be the null pointer constant:<p><pre><code>   char *p = 0; // null pointer, no diagnostic\n   char *q = 0x0;  // error, integer to pointer with no cast\n</code></pre>\nThe downside is that the AST would have to retain that representation detail somewhere (possibly just in a single Boolean flag)."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "GCC 13 Supports New C2x Features, Including Nullptr, Enhanced Enumerations"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.infoq.com/news/2023/05/gcc13-c2x-features/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_kazinator",
+    "story_35949368"
+  ],
+  "author": "kazinator",
+  "children": [
+    35956532
+  ],
+  "comment_text": "I think it&#x27;s a fine design. Obviously, the C++ people who invented<p><pre><code>  virtual void fun() = 0;\n</code></pre>\nwere blind to whatever mistake it embodies.<p>When I gained the proper understanding that 0 is a null pointer constant, I immediatelly stopped using NULL. It&#x27;s so much nicer.<p>- It works fine in a typeless language in which every value is a machine word, and integers and the null pointer share exactly the same representation.<p>- It works fine in a strongly typed language, where context indicates what zero means, even in the context of different types of different sizes and representations.<p>Unfortunately C (and also C++) contains some untyped areas, like variadic argument lists.<p>I would have designed it differently: only the token 0 would have the special overloaded meaning, and not all constant zero-valued expressions of any integer type. So (0 + 0) would not be a null pointer.<p>In unsafe contexts, the use of a 0 token would be diagnosed.<p><pre><code>   printf(&quot;...&quot;, ... 0, ...); &#x2F;&#x2F; diagnosed\n\n   printf(&quot;...&quot;, ... 0L, ...); &#x2F;&#x2F; not diagnosed: argument of long type\n\n   printf(&quot;...&quot;, ... 0 + 0, ...); &#x2F;&#x2F; not diagnosed: argument of int type\n\n   printf(&quot;...&quot;, ... (void *) 0, ...); &#x2F;&#x2F; not diagnosed: null pointer of (void *) type.\n</code></pre>\nI think I would also not have the hexadecimal or octal zero tokens be the null pointer constant:<p><pre><code>   char *p = 0; &#x2F;&#x2F; null pointer, no diagnostic\n   char *q = 0x0;  &#x2F;&#x2F; error, integer to pointer with no cast\n</code></pre>\nThe downside is that the AST would have to retain that representation detail somewhere (possibly just in a single Boolean flag).",
+  "created_at": "2023-05-15T23:19:11Z",
+  "created_at_i": 1684192751,
+  "objectID": "35955844",
+  "parent_id": 35953187,
+  "story_id": 35949368,
+  "story_title": "GCC 13 Supports New C2x Features, Including Nullptr, Enhanced Enumerations",
+  "story_url": "https://www.infoq.com/news/2023/05/gcc13-c2x-features/",
+  "updated_at": "2024-09-20T14:03:23Z"
+}

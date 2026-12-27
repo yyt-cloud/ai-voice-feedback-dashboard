@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id470907476"
+    },
+    "name": {
+      "label": "Dasherdash123"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T07:07:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14949336537"
+  },
+  "title": {
+    "label": "Forward Deployed Engineer"
+  },
+  "content": {
+    "label": "I am a forward deploy engineer, and I use this application and have found the functionality to be superb compared to anything out there in the market. The ability for me to just start a dictation mode and take notes on a conversation that is happening in person (without having to pay for plaude or any other note-taking application that costs an arm and a leg) is tremendous. Well done.\n- Functionality: 10 out of 10\n- Usability: 10 out of 10\n- Agentic usability and understanding: 10 out of 10\n If you don't have this app yet you are falling behind",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "trealira"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; It's an untyped #define<p>Pure decimal integer literals (like 86) are typed as &quot;int&quot; in C, rather than being typeless and triggering type inference. This is a pain when you accidentally write something like this:<p><pre><code>  uint64_t n = 1 &lt;&lt; 32;\n</code></pre>\nOn modern desktop platforms, an int is 32 bits, so 1 &lt;&lt; 32 is 0, not 2^32, even though a 64-bit integer is wide enough to support that.<p>Regardless, it's not relevant here, because if an integer and an unsigned integer of the same size are compared the integer is implicitly cast to unsigned integer, and 86 is fine for both signed and unsigned integers (so &quot;MAX(npins, SYS_kbind)&quot; is safe)."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "OpenBSD – pinning all system calls"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://marc.info/?l=openbsd-tech&m=170205367232026&w=2"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_trealira",
+    "story_38579913"
+  ],
+  "author": "trealira",
+  "comment_text": "&gt; It&#x27;s an untyped #define<p>Pure decimal integer literals (like 86) are typed as &quot;int&quot; in C, rather than being typeless and triggering type inference. This is a pain when you accidentally write something like this:<p><pre><code>  uint64_t n = 1 &lt;&lt; 32;\n</code></pre>\nOn modern desktop platforms, an int is 32 bits, so 1 &lt;&lt; 32 is 0, not 2^32, even though a 64-bit integer is wide enough to support that.<p>Regardless, it&#x27;s not relevant here, because if an integer and an unsigned integer of the same size are compared the integer is implicitly cast to unsigned integer, and 86 is fine for both signed and unsigned integers (so &quot;MAX(npins, SYS_kbind)&quot; is safe).",
+  "created_at": "2023-12-12T04:39:38Z",
+  "created_at_i": 1702355978,
+  "objectID": "38609584",
+  "parent_id": 38609435,
+  "story_id": 38579913,
+  "story_title": "OpenBSD – pinning all system calls",
+  "story_url": "https://marc.info/?l=openbsd-tech&m=170205367232026&w=2",
+  "updated_at": "2024-09-20T15:48:19Z"
+}

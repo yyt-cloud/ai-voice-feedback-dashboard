@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id438892812"
+    },
+    "name": {
+      "label": "JamesFromNJ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T06:35:11-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14949223265"
+  },
+  "title": {
+    "label": "Tremendous"
+  },
+  "content": {
+    "label": "I’m a fair typist, maybe 50 words per min. WISPR is a game changer for me. HIGHLY RECOMMENDED!!!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

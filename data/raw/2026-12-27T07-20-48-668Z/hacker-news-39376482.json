@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "pie_flavor"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "If Racket has what they're looking for and CL doesn't, then that's proof that the assertion is wrong, because Racket is far less popular than CL.<p>The correct answer to the question is the obvious one: the parentheses. Visually, semantically, practically, expressibly, and legibly. And the typelessness,  and the ecosystem, and in general the idiosyncrasies, almost none of which add value.<p>All the standard counterarguments have been done to death, none of them are any good, but more importantly, they're not how popularity works."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Why is Common Lisp not the most popular programming language?"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://daninus14.github.io/posts/Why-is-Common-Lisp-not-the-Most-Popular-Programming-Language.html"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_pie_flavor",
+    "story_39375788"
+  ],
+  "author": "pie_flavor",
+  "comment_text": "If Racket has what they&#x27;re looking for and CL doesn&#x27;t, then that&#x27;s proof that the assertion is wrong, because Racket is far less popular than CL.<p>The correct answer to the question is the obvious one: the parentheses. Visually, semantically, practically, expressibly, and legibly. And the typelessness,  and the ecosystem, and in general the idiosyncrasies, almost none of which add value.<p>All the standard counterarguments have been done to death, none of them are any good, but more importantly, they&#x27;re not how popularity works.",
+  "created_at": "2024-02-14T22:30:14Z",
+  "created_at_i": 1707949814,
+  "objectID": "39376482",
+  "parent_id": 39375788,
+  "story_id": 39375788,
+  "story_title": "Why is Common Lisp not the most popular programming language?",
+  "story_url": "https://daninus14.github.io/posts/Why-is-Common-Lisp-not-the-Most-Popular-Programming-Language.html",
+  "updated_at": "2024-09-20T16:28:58Z"
+}

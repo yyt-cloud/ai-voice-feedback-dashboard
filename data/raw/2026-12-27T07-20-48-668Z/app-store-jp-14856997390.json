@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1997260831"
+    },
+    "name": {
+      "label": "miyu 1211"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-01T00:19:58-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14856997390"
+  },
+  "title": {
+    "label": "キーボードはいいのあるよ！でもSimeji部はなぁ🤔"
+  },
+  "content": {
+    "label": "タイトルの通り、キーボードはいいのが沢山ありすぎてとても満喫しております！ですが、Simeji部というものがあって、それはインスタみたいな感じなんですけど、民度が悪くて、、私的にはあまり開きたくないですね。なにかご質問あれば気軽にどうぞ！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

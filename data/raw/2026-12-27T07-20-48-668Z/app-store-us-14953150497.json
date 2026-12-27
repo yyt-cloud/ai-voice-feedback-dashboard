@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id1670576068"
+    },
+    "name": {
+      "label": "BFFggg6122"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T06:15:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14953150497"
+  },
+  "title": {
+    "label": "Best app"
+  },
+  "content": {
+    "label": "I'm using the dictation right now and it is so great. First of all the old one messed up so much and now it's so much better. Ever since I got this app it was amazing. It fixed everything for me it's easier to write down stuff and you go way faster than normal typing. It's also compatible on computers. For example it can use slang words like broski, chimpanzini, banana ni, and 69 this is great for texting friends, making notes, and so much more.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

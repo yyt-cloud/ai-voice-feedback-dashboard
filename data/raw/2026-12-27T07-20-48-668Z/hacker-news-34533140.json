@@ -1,0 +1,36 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "mekoka"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "My priority is to get things done. Ubuntu (DigitalOcean VPS), Django, Postgres, HTMX. I'm going full old school boring tech. No excitement. No drama. I might even go typeless if the code is of reasonably manageable size."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Ask HN: What would be your stack if you are building an MVP today?"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_mekoka",
+    "story_34530052"
+  ],
+  "author": "mekoka",
+  "children": [
+    34533182
+  ],
+  "comment_text": "My priority is to get things done. Ubuntu (DigitalOcean VPS), Django, Postgres, HTMX. I&#x27;m going full old school boring tech. No excitement. No drama. I might even go typeless if the code is of reasonably manageable size.",
+  "created_at": "2023-01-26T15:44:26Z",
+  "created_at_i": 1674747866,
+  "objectID": "34533140",
+  "parent_id": 34530052,
+  "story_id": 34530052,
+  "story_title": "Ask HN: What would be your stack if you are building an MVP today?",
+  "updated_at": "2024-09-20T13:11:12Z"
+}

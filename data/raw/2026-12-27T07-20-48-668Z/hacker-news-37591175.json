@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "wheelerof4te"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Same as Python.<p>It could have been based on tuples and records (similar to SQL), but we somehow got typeless OOP.<p>Wasted opportunity."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Fixing for loops in Go 1.22"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://go.dev/blog/loopvar-preview"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_wheelerof4te",
+    "story_37575204"
+  ],
+  "author": "wheelerof4te",
+  "comment_text": "Same as Python.<p>It could have been based on tuples and records (similar to SQL), but we somehow got typeless OOP.<p>Wasted opportunity.",
+  "created_at": "2023-09-20T22:54:45Z",
+  "created_at_i": 1695250485,
+  "objectID": "37591175",
+  "parent_id": 37582392,
+  "story_id": 37575204,
+  "story_title": "Fixing for loops in Go 1.22",
+  "story_url": "https://go.dev/blog/loopvar-preview",
+  "updated_at": "2024-09-20T15:16:16Z"
+}

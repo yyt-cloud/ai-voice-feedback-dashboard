@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id42458235"
+    },
+    "name": {
+      "label": "Lost in Tactics"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T09:55:05-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14953892385"
+  },
+  "title": {
+    "label": "No *EDIT* summary feature on iOS app. No subscription."
+  },
+  "content": {
+    "label": "I was close to getting subscription until this annoyance. \n\nFirst - I don't own or use PC, nor Mac - all that to say.., I'm aware those have edit summary.\n\nI speak, specifically for iOS Wispr Flow app. Why do you not have *EDIT summary* on here? \n\n\nUsually, your ai (is a delight) but at times, it messes up bad.\n\nIn those cases →  you the developer, make it worse by adding frustration & annoyance into the process. How?\n\nWhen our mind searches for the edit button.. and it turns out (it's not here) then our minds go to..\n\nHow! can a.. *very basic feature\" be missing? Here we are a few days away from 2027 →  and you don't have an edit summary button?\n\nIf you want my subscription - you need to add at minimum, the basic features. Until then I stay on free.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

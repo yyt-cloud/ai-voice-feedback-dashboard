@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "cardanome"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "JS ist not typeless. In fact dynamic languages allow you to use very complex types that are not even possible to express in most static type systems. That is why TS needed to have such an advanced and complex type system to catch at least most of it's power.<p>You are right that dynamic typing is a valid style though and offers some great advantages but also disadvantages. That is why most dynamic languages have added gradual typing support to have the best of both worlds. The real issue is the weak typing in JS which is an design mistake in retrospect."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Just Say No to JavaScript"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.infoworld.com/article/3616471/just-say-no-to-javascript.html"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_cardanome",
+    "story_42375288"
+  ],
+  "author": "cardanome",
+  "comment_text": "JS ist not typeless. In fact dynamic languages allow you to use very complex types that are not even possible to express in most static type systems. That is why TS needed to have such an advanced and complex type system to catch at least most of it&#x27;s power.<p>You are right that dynamic typing is a valid style though and offers some great advantages but also disadvantages. That is why most dynamic languages have added gradual typing support to have the best of both worlds. The real issue is the weak typing in JS which is an design mistake in retrospect.",
+  "created_at": "2024-12-10T11:58:50Z",
+  "created_at_i": 1733831930,
+  "objectID": "42376036",
+  "parent_id": 42375680,
+  "story_id": 42375288,
+  "story_title": "Just Say No to JavaScript",
+  "story_url": "https://www.infoworld.com/article/3616471/just-say-no-to-javascript.html",
+  "updated_at": "2024-12-10T17:03:29Z"
+}

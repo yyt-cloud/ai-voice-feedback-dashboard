@@ -1,0 +1,33 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "theGeatZhopa"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Ok, so it won't be a problem to understand programming on logic level..  there are a few concepts of good and wrong do's. I think you better off with JavaScript here, as the HTML CSS part is already understood. It's a typeless language, which mean you just define a variable, give it a value. And where ever you use this variable, all the consuming functions are doing the typing by them selves. It's more of ease."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Programming Language to Track Workouts?"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_theGeatZhopa",
+    "story_39435219"
+  ],
+  "author": "theGeatZhopa",
+  "comment_text": "Ok, so it won&#x27;t be a problem to understand programming on logic level..  there are a few concepts of good and wrong do&#x27;s. I think you better off with JavaScript here, as the HTML CSS part is already understood. It&#x27;s a typeless language, which mean you just define a variable, give it a value. And where ever you use this variable, all the consuming functions are doing the typing by them selves. It&#x27;s more of ease.",
+  "created_at": "2024-02-19T22:58:36Z",
+  "created_at_i": 1708383516,
+  "objectID": "39435846",
+  "parent_id": 39435754,
+  "story_id": 39435219,
+  "story_title": "Programming Language to Track Workouts?",
+  "updated_at": "2024-09-20T16:25:21Z"
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1817865114"
+    },
+    "name": {
+      "label": "流花ƒ ̵̲˝꒭~ƕ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T01:04:14-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14840057220"
+  },
+  "title": {
+    "label": "マジでオススメ"
+  },
+  "content": {
+    "label": "Simejiは色々な変換機能やキーボードがあるのでタイトル通りマッジでオススメです!!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

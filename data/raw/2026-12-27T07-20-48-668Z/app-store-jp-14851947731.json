@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id827928173"
+    },
+    "name": {
+      "label": "痩せたい主婦"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-29T18:41:00-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14851947731"
+  },
+  "title": {
+    "label": "これしか使わない❣️"
+  },
+  "content": {
+    "label": "以前から使ってますが、久々にアプリを見たところ、以前はキーボードが無料のものだけを選ぶ他は有料だったのに、今回開いたところ、広告を見れば欲しいキーボードを無料でGET出来るようになっており、とても助かります✨\nやっぱりSimejiが1番です🥰",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

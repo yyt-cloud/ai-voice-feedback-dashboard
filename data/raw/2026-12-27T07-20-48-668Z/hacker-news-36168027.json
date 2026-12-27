@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "FpUser"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt;&quot;std::array&lt;type,N&gt;&quot;<p>Unless you mean array of anything like in typeless dynamic languages I do not see anything awkward about STL arrays in C++."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Neverflow: C macros that guard against buffer overflows"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.com/skullchap/neverflow"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_FpUser",
+    "story_36163542"
+  ],
+  "author": "FpUser",
+  "children": [
+    36172127
+  ],
+  "comment_text": "&gt;&quot;std::array&lt;type,N&gt;&quot;<p>Unless you mean array of anything like in typeless dynamic languages I do not see anything awkward about STL arrays in C++.",
+  "created_at": "2023-06-02T17:19:15Z",
+  "created_at_i": 1685726355,
+  "objectID": "36168027",
+  "parent_id": 36165986,
+  "story_id": 36163542,
+  "story_title": "Neverflow: C macros that guard against buffer overflows",
+  "story_url": "https://github.com/skullchap/neverflow",
+  "updated_at": "2024-09-20T14:16:55Z"
+}

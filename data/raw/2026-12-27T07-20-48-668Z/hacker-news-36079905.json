@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "naruhodo"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; I will call it the Barely C Programming Language<p>Or BCPL, for short.<p>&gt; The C programming language was devised in the early 1970s as a system implementation language for the nascent Unix operating system. Derived from the typeless language BCPL, it evolved a type structure; created on a tiny machine as a tool to improve a meager programming environment, it has become one of the dominant languages of today. This paper studies its evolution. [1]<p>[1] <a href=\"https://www.bell-labs.com/usr/dmr/www/chist.html\" rel=\"nofollow\">https://www.bell-labs.com/usr/dmr/www/chist.html</a>"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "SectorC: A C Compiler in 512 bytes"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://xorvoid.com/sectorc.html"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_naruhodo",
+    "story_36064971"
+  ],
+  "author": "naruhodo",
+  "comment_text": "&gt; I will call it the Barely C Programming Language<p>Or BCPL, for short.<p>&gt; The C programming language was devised in the early 1970s as a system implementation language for the nascent Unix operating system. Derived from the typeless language BCPL, it evolved a type structure; created on a tiny machine as a tool to improve a meager programming environment, it has become one of the dominant languages of today. This paper studies its evolution. [1]<p>[1] <a href=\"https:&#x2F;&#x2F;www.bell-labs.com&#x2F;usr&#x2F;dmr&#x2F;www&#x2F;chist.html\" rel=\"nofollow\">https:&#x2F;&#x2F;www.bell-labs.com&#x2F;usr&#x2F;dmr&#x2F;www&#x2F;chist.html</a>",
+  "created_at": "2023-05-26T04:26:05Z",
+  "created_at_i": 1685075165,
+  "objectID": "36079905",
+  "parent_id": 36064971,
+  "story_id": 36064971,
+  "story_title": "SectorC: A C Compiler in 512 bytes",
+  "story_url": "https://xorvoid.com/sectorc.html",
+  "updated_at": "2024-09-20T14:15:20Z"
+}

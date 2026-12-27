@@ -1,0 +1,45 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "pavlov"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I wish I could wave a magic wand and replace all the Python in the world with JavaScript.<p>The languages are practically equal in terms of features. They're both typeless with layered-on crutches available to make the runaway dynamism less painful. They both have weird footguns and ugly syntax and annoying design flaws, but these are different for each. So if you're forced to use both languages, it's an endless pain in the ass to remember which stupid runtime error can happen in JS but not Python and vice versa.<p>So JS can replace Python... But Python can't replace JS simply because it's unavoidable on the front-end. Since you must have JS code anyway, why use a language that's functionally very similar but different enough in syntax and API that you'll be writing bugs all the time? Just stick with JS and start drinking like me."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Why Python keeps growing, explained"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.blog/2023-03-02-why-python-keeps-growing-explained/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_pavlov",
+    "story_35006777"
+  ],
+  "author": "pavlov",
+  "children": [
+    35009495,
+    35009932,
+    35009498,
+    35011204
+  ],
+  "comment_text": "I wish I could wave a magic wand and replace all the Python in the world with JavaScript.<p>The languages are practically equal in terms of features. They&#x27;re both typeless with layered-on crutches available to make the runaway dynamism less painful. They both have weird footguns and ugly syntax and annoying design flaws, but these are different for each. So if you&#x27;re forced to use both languages, it&#x27;s an endless pain in the ass to remember which stupid runtime error can happen in JS but not Python and vice versa.<p>So JS can replace Python... But Python can&#x27;t replace JS simply because it&#x27;s unavoidable on the front-end. Since you must have JS code anyway, why use a language that&#x27;s functionally very similar but different enough in syntax and API that you&#x27;ll be writing bugs all the time? Just stick with JS and start drinking like me.",
+  "created_at": "2023-03-03T13:36:18Z",
+  "created_at_i": 1677850578,
+  "objectID": "35009389",
+  "parent_id": 35006777,
+  "story_id": 35006777,
+  "story_title": "Why Python keeps growing, explained",
+  "story_url": "https://github.blog/2023-03-02-why-python-keeps-growing-explained/",
+  "updated_at": "2024-09-20T13:22:28Z"
+}

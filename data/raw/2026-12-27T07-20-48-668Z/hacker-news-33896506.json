@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "bcrosby95"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; I've noticed that people with a huge background in dynamic languages tend to have a natural refusal for static types. Lispers are a community with such an attitude, even the typed lisps like typed/racket seem to be born more to please people wanting typecheckers and academics than the userbase itself.<p>I feel like it's the opposite.  It seems like we have this huge wave of a push for static types.  The only way I can explain it to myself is that a bunch of people using dynamically typed languages finally came over to the static typing side.  And I say this as someone that worked using statically typed languages for pretty much all of their career.<p>I get it for TypeScript and the frontend.  The frontend is a huge, complex mess of interactions, in the same codebase.  Static types are awesome there.<p>But the way we write most backend systems these days, IMHO, static types are practically a nothingburger.  Sure, they were awesome when I was working on those millions of LOC projects back in the 2000s.  But nowadays those millions of locs are spread across N projects which are separated by a typeless network boundary so I'm not looking at anything more than 50-100k LOC anyways.<p>So I just don't get it.  Systems are written in a way that devalues static typing, but it feels like the demand for it is higher than ever."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Elixir – HUGE Release Coming Soon"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://genserver.social/notice/AQIfjB7SQcuEwPGEAC"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_bcrosby95",
+    "story_33894688"
+  ],
+  "author": "bcrosby95",
+  "children": [
+    33897149,
+    33896693
+  ],
+  "comment_text": "&gt; I&#x27;ve noticed that people with a huge background in dynamic languages tend to have a natural refusal for static types. Lispers are a community with such an attitude, even the typed lisps like typed&#x2F;racket seem to be born more to please people wanting typecheckers and academics than the userbase itself.<p>I feel like it&#x27;s the opposite.  It seems like we have this huge wave of a push for static types.  The only way I can explain it to myself is that a bunch of people using dynamically typed languages finally came over to the static typing side.  And I say this as someone that worked using statically typed languages for pretty much all of their career.<p>I get it for TypeScript and the frontend.  The frontend is a huge, complex mess of interactions, in the same codebase.  Static types are awesome there.<p>But the way we write most backend systems these days, IMHO, static types are practically a nothingburger.  Sure, they were awesome when I was working on those millions of LOC projects back in the 2000s.  But nowadays those millions of locs are spread across N projects which are separated by a typeless network boundary so I&#x27;m not looking at anything more than 50-100k LOC anyways.<p>So I just don&#x27;t get it.  Systems are written in a way that devalues static typing, but it feels like the demand for it is higher than ever.",
+  "created_at": "2022-12-07T16:39:15Z",
+  "created_at_i": 1670431155,
+  "objectID": "33896506",
+  "parent_id": 33895558,
+  "story_id": 33894688,
+  "story_title": "Elixir – HUGE Release Coming Soon",
+  "story_url": "https://genserver.social/notice/AQIfjB7SQcuEwPGEAC",
+  "updated_at": "2024-09-20T12:44:56Z"
+}

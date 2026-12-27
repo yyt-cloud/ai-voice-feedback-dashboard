@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "dureuill"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; Those who like explicit types can add as many annotations as they need in OCaml.<p>They cannot add it in other people's libraries.<p>&gt; did not stop Python rising to conqueror the world<p>I wasn't talking popularity, I was talking maintainability. Python is not a stellar example of maintainability (source: maintained the Python API for a timeless debugger for 5 years).<p>Python's ubiquity is unfortunate, thankfully there seems to be a movement away from typeless signatures, both with Python's gradual typing (an underwhelming implementation of gradual typing, unfortunately) and Typescript."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Coroutines and effects"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://without.boats/blog/coroutines-and-effects/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_dureuill",
+    "story_40097681"
+  ],
+  "author": "dureuill",
+  "children": [
+    40120626
+  ],
+  "comment_text": "&gt; Those who like explicit types can add as many annotations as they need in OCaml.<p>They cannot add it in other people&#x27;s libraries.<p>&gt; did not stop Python rising to conqueror the world<p>I wasn&#x27;t talking popularity, I was talking maintainability. Python is not a stellar example of maintainability (source: maintained the Python API for a timeless debugger for 5 years).<p>Python&#x27;s ubiquity is unfortunate, thankfully there seems to be a movement away from typeless signatures, both with Python&#x27;s gradual typing (an underwhelming implementation of gradual typing, unfortunately) and Typescript.",
+  "created_at": "2024-04-22T14:37:47Z",
+  "created_at_i": 1713796667,
+  "objectID": "40114811",
+  "parent_id": 40113549,
+  "story_id": 40097681,
+  "story_title": "Coroutines and effects",
+  "story_url": "https://without.boats/blog/coroutines-and-effects/",
+  "updated_at": "2026-02-03T20:51:38Z"
+}

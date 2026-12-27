@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id37048314"
+    },
+    "name": {
+      "label": "EqualOpportunity"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T19:52:59-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14955417448"
+  },
+  "title": {
+    "label": "Fantastic!"
+  },
+  "content": {
+    "label": "I find Wispr Flow to be invaluable for me at work and in taking care of my home and personal things. Thank you for this fabulous tool!",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

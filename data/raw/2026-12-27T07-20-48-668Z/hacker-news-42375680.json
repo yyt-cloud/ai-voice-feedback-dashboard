@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "akira2501"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "&gt; The lack of explicit typing.<p>The JIT seems to figure it out just fine.  Otherwise typeless programming is just a particular style and it's not particularly complicated just different.  I've never understood this rationale in a language that does not have pointers."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Just Say No to JavaScript"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.infoworld.com/article/3616471/just-say-no-to-javascript.html"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_akira2501",
+    "story_42375288"
+  ],
+  "author": "akira2501",
+  "children": [
+    42376036,
+    42376128
+  ],
+  "comment_text": "&gt; The lack of explicit typing.<p>The JIT seems to figure it out just fine.  Otherwise typeless programming is just a particular style and it&#x27;s not particularly complicated just different.  I&#x27;ve never understood this rationale in a language that does not have pointers.",
+  "created_at": "2024-12-10T10:56:34Z",
+  "created_at_i": 1733828194,
+  "objectID": "42375680",
+  "parent_id": 42375648,
+  "story_id": 42375288,
+  "story_title": "Just Say No to JavaScript",
+  "story_url": "https://www.infoworld.com/article/3616471/just-say-no-to-javascript.html",
+  "updated_at": "2024-12-10T18:50:24Z"
+}

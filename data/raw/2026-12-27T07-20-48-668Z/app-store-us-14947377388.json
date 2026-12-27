@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id134276751"
+    },
+    "name": {
+      "label": "Treetop327"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-22T18:49:08-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.0"
+  },
+  "id": {
+    "label": "14947377388"
+  },
+  "title": {
+    "label": "It works! No more editing my speech-to-text!"
+  },
+  "content": {
+    "label": "I grew so tired of Siri getting my speech-to-text right then suddenly changing it as I hit send. Also frustrated that Siri's speech-to-text has not improved over the years. It's even devolved.\n\nThis product does what it says: grabs my speech, makes sense of it. I can change my mind mid-sentence and it figures out what I meant to say. Types that up nicely. Very impressive. I love it. Highly recommended. Worth the cost.  I used it to write this review. \n\nNote to the developers: the only change I'd like is to have the hold-your-finger-on-the-spacebar cursor slow down for the rare events when I do need to make edits. This part I had to edit to get those dashes in there but I could 👍 (oh! You roll your finger for fine edits…never mind)",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

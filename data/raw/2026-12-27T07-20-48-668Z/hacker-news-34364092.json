@@ -1,0 +1,36 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "graderjs"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "This is going to sounds super hash and will probably ruin a lot of folks days, so I'm sorry, but...I love how these snooty elitist overgeneralized denunciations of &quot;those typeless savages&quot; pass for reasoned argument and justification within the hoards of the type zealots.<p>When I think in reality, it's just people who were forced to use TypeScript because their workplaces gave them &quot;no choice&quot; (always a choice folks), are expressing their pent up rage, through a sort of weird, Stockholm-syndrome projection response--&quot;Those non-hostages have it way worse than us, they're actually beneath us: subhuman even. I'm thankful to our Typed overlords for giving us dignity, refinement, and superior codebases. All praise the ascetic self-flagellatory TS gods.&quot;"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Ask HN: Is TypeScript worth it?"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_graderjs",
+    "story_34359504"
+  ],
+  "author": "graderjs",
+  "children": [
+    34364328
+  ],
+  "comment_text": "This is going to sounds super hash and will probably ruin a lot of folks days, so I&#x27;m sorry, but...I love how these snooty elitist overgeneralized denunciations of &quot;those typeless savages&quot; pass for reasoned argument and justification within the hoards of the type zealots.<p>When I think in reality, it&#x27;s just people who were forced to use TypeScript because their workplaces gave them &quot;no choice&quot; (always a choice folks), are expressing their pent up rage, through a sort of weird, Stockholm-syndrome projection response--&quot;Those non-hostages have it way worse than us, they&#x27;re actually beneath us: subhuman even. I&#x27;m thankful to our Typed overlords for giving us dignity, refinement, and superior codebases. All praise the ascetic self-flagellatory TS gods.&quot;",
+  "created_at": "2023-01-13T04:52:57Z",
+  "created_at_i": 1673585577,
+  "objectID": "34364092",
+  "parent_id": 34363820,
+  "story_id": 34359504,
+  "story_title": "Ask HN: Is TypeScript worth it?",
+  "updated_at": "2024-09-20T13:04:58Z"
+}

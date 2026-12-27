@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "eimrine"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Why typed PL Pascal is better than typeless PL Lisp for absolutely beginners? I am a beginner mentor to some students but I can not even think about setting up the DOS.\nBTW I am also from post-Soviet country and my first PL I ever wrote a program was Pascal but all I can remember about it is Pascal-strings, := operator and segregation between functions and procedures."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Two years of teaching high school CS"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://blog.charliemeyer.co/what-i-learned-from-two-years-of-teaching-high-school-cs/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_eimrine",
+    "story_36355172"
+  ],
+  "author": "eimrine",
+  "children": [
+    36357787
+  ],
+  "comment_text": "Why typed PL Pascal is better than typeless PL Lisp for absolutely beginners? I am a beginner mentor to some students but I can not even think about setting up the DOS.\nBTW I am also from post-Soviet country and my first PL I ever wrote a program was Pascal but all I can remember about it is Pascal-strings, := operator and segregation between functions and procedures.",
+  "created_at": "2023-06-16T14:48:40Z",
+  "created_at_i": 1686926920,
+  "objectID": "36357454",
+  "parent_id": 36356413,
+  "story_id": 36355172,
+  "story_title": "Two years of teaching high school CS",
+  "story_url": "https://blog.charliemeyer.co/what-i-learned-from-two-years-of-teaching-high-school-cs/",
+  "updated_at": "2024-09-20T14:25:08Z"
+}

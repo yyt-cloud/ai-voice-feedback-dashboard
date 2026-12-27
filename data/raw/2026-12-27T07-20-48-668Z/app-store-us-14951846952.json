@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id226648566"
+    },
+    "name": {
+      "label": "neaumusic"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T21:58:13-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14951846952"
+  },
+  "title": {
+    "label": "Good but lacking polish"
+  },
+  "content": {
+    "label": "I use it all the time simply because I’m unaware of a better alternative at the moment. Its janky at best and the keyboard downright sucks, but its the most convenient way to just tap a better siri dictation button and get your thoughts out to keep up with AI",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

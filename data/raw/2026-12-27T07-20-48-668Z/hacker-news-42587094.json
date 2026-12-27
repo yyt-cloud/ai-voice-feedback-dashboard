@@ -1,0 +1,48 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "algorithmsRcool"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I go a little back and forth on this with my experience in F#, which relies heavily on inferred types. You can write <i>a lot</i> of F# before you need to add type annotations, but eventually, things become a spiderweb. The key issue is when you make a 'small' change to some method/value, the changes ripple through the program creating confusing errors sometimes where the compiler is trying to knit things together.<p>After a while, I found myself adding back types in a decent number of places to &quot;anchor&quot; the type inference, indicating that a certain type/signature is fixed and a change should be carefully considered.<p>I still don't know how folks deal with these kinds of changes in weakly typed languages without always allowing bugs to pour into their code over time. But I do love the &quot;move fast&quot; and low boiler-plate aspects of &quot;typeless&quot; coding."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Types are a basic tool of software design (2018)"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.tedinski.com/2018/12/05/types-as-design-tool.html"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_algorithmsRcool",
+    "story_42557692"
+  ],
+  "author": "algorithmsRcool",
+  "children": [
+    42587484,
+    42587144,
+    42588868,
+    42588049,
+    42588126,
+    42592843,
+    42592912
+  ],
+  "comment_text": "I go a little back and forth on this with my experience in F#, which relies heavily on inferred types. You can write <i>a lot</i> of F# before you need to add type annotations, but eventually, things become a spiderweb. The key issue is when you make a &#x27;small&#x27; change to some method&#x2F;value, the changes ripple through the program creating confusing errors sometimes where the compiler is trying to knit things together.<p>After a while, I found myself adding back types in a decent number of places to &quot;anchor&quot; the type inference, indicating that a certain type&#x2F;signature is fixed and a change should be carefully considered.<p>I still don&#x27;t know how folks deal with these kinds of changes in weakly typed languages without always allowing bugs to pour into their code over time. But I do love the &quot;move fast&quot; and low boiler-plate aspects of &quot;typeless&quot; coding.",
+  "created_at": "2025-01-03T16:38:46Z",
+  "created_at_i": 1735922326,
+  "objectID": "42587094",
+  "parent_id": 42557692,
+  "story_id": 42557692,
+  "story_title": "Types are a basic tool of software design (2018)",
+  "story_url": "https://www.tedinski.com/2018/12/05/types-as-design-tool.html",
+  "updated_at": "2025-04-29T06:16:22Z"
+}

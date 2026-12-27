@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "tristanbvk"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "As a lover of assembly, I really do love the typeless nature of Forth, great fun. Along with the stack-based computation. There were also cells which was like a heap from what I recall.<p>I taught myself some Forth, I ought to get back into it though!"
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "The Zen of Forth"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://cohost.org/offset---cyan/post/728975-the-zen-of-forth"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_tristanbvk",
+    "story_34158235"
+  ],
+  "author": "tristanbvk",
+  "comment_text": "As a lover of assembly, I really do love the typeless nature of Forth, great fun. Along with the stack-based computation. There were also cells which was like a heap from what I recall.<p>I taught myself some Forth, I ought to get back into it though!",
+  "created_at": "2022-12-30T14:43:02Z",
+  "created_at_i": 1672411382,
+  "objectID": "34185441",
+  "parent_id": 34158235,
+  "story_id": 34158235,
+  "story_title": "The Zen of Forth",
+  "story_url": "https://cohost.org/offset---cyan/post/728975-the-zen-of-forth",
+  "updated_at": "2024-09-20T12:55:40Z"
+}

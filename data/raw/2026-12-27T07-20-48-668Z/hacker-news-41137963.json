@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "bluetomcat"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "It's a weakly-typed language that is rooted in the typeless, machine-word-oriented nature of BCPL. The &quot;char&quot; type in the early implementation for PDP-11 was just a feature to benefit from the byte-addressing capabilities of the machine. Everything else was an int. Pointers were compatible with ints without any conversion. Functions were implicitly returning int and taking an unspecified number of int parameters.<p>As the language grew and attempted to cover a larger set of architectures, &quot;int&quot;, &quot;short&quot;, &quot;long&quot; started to mean different things on different machines. C99 attempted to fix the mess with stdint.h."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "C Isn't a Programming Language Anymore (2022)"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://faultlore.com/blah/c-isnt-a-language/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_bluetomcat",
+    "story_41137063"
+  ],
+  "author": "bluetomcat",
+  "comment_text": "It&#x27;s a weakly-typed language that is rooted in the typeless, machine-word-oriented nature of BCPL. The &quot;char&quot; type in the early implementation for PDP-11 was just a feature to benefit from the byte-addressing capabilities of the machine. Everything else was an int. Pointers were compatible with ints without any conversion. Functions were implicitly returning int and taking an unspecified number of int parameters.<p>As the language grew and attempted to cover a larger set of architectures, &quot;int&quot;, &quot;short&quot;, &quot;long&quot; started to mean different things on different machines. C99 attempted to fix the mess with stdint.h.",
+  "created_at": "2024-08-02T11:36:25Z",
+  "created_at_i": 1722598585,
+  "objectID": "41137963",
+  "parent_id": 41137856,
+  "story_id": 41137063,
+  "story_title": "C Isn't a Programming Language Anymore (2022)",
+  "story_url": "https://faultlore.com/blah/c-isnt-a-language/",
+  "updated_at": "2024-09-20T17:33:09Z"
+}

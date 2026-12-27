@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "wokkel"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "The main reason i avoid any typeless language is dates... how do i represent a date/time including a time zone has been badly reinvented so many times. A string type is never the way to go there in my opinion."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "XML is better than YAML – Hear me out"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://changelog.com/posts/xml-better-than-yaml"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_wokkel",
+    "story_37586580"
+  ],
+  "author": "wokkel",
+  "children": [
+    37595350,
+    37594065
+  ],
+  "comment_text": "The main reason i avoid any typeless language is dates... how do i represent a date&#x2F;time including a time zone has been badly reinvented so many times. A string type is never the way to go there in my opinion.",
+  "created_at": "2023-09-21T06:51:38Z",
+  "created_at_i": 1695279098,
+  "objectID": "37594043",
+  "parent_id": 37593259,
+  "story_id": 37586580,
+  "story_title": "XML is better than YAML – Hear me out",
+  "story_url": "https://changelog.com/posts/xml-better-than-yaml",
+  "updated_at": "2024-09-20T15:16:37Z"
+}

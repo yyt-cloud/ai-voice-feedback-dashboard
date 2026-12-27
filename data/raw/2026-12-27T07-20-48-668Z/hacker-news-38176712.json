@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "benj111"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Well theres pointer dereferencing.<p>I'm not sure if the int type actually does anything. It may just be Typeless, and there's no difference between an int and a pointer, if you want to treat an int as a pointer, you just dereference it.<p>That's how it works in assembly."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "A C Compiler that fits in the 512 byte boot sector of an x86 machine"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://github.com/xorvoid/sectorc"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_benj111",
+    "story_38176062"
+  ],
+  "author": "benj111",
+  "children": [
+    38177213,
+    38177076
+  ],
+  "comment_text": "Well theres pointer dereferencing.<p>I&#x27;m not sure if the int type actually does anything. It may just be Typeless, and there&#x27;s no difference between an int and a pointer, if you want to treat an int as a pointer, you just dereference it.<p>That&#x27;s how it works in assembly.",
+  "created_at": "2023-11-07T13:56:05Z",
+  "created_at_i": 1699365365,
+  "objectID": "38176712",
+  "parent_id": 38176603,
+  "story_id": 38176062,
+  "story_title": "A C Compiler that fits in the 512 byte boot sector of an x86 machine",
+  "story_url": "https://github.com/xorvoid/sectorc",
+  "updated_at": "2024-09-20T15:39:55Z"
+}

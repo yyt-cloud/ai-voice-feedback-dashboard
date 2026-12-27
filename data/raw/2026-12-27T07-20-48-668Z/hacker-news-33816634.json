@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "gruffle"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "The comments in the article you linked dismantle most of the arguments made.<p>From one of the comments:<p><a href=\"https://dev.to/aussieguy/the-non-broken-promise-of-static-typing\" rel=\"nofollow\">https://dev.to/aussieguy/the-non-broken-promise-of-static-ty...</a><p>&gt; The article covers a study of the same name. In it, researchers looked at 400 fixed bugs in JavaScript projects hosted on GitHub. For each bug, the researchers tried to see if adding type annotations (using TypeScript and Flow) would detect the bug. The results? A substantial 15% of bugs could be detected using type annotations. With this reduction in bugs, it's hard to deny the value of static typing.<p>&gt; Yes, I'm sure the LOAD instructions take pictures of cats as operands via their typeless instruction sets... What in earth are you on??<p>Have you written any assembly? Assembly generally has no or very rudimentary type checking, you're generally dealing with words/bytes and addresses, you can arithmetically add parts of strings, divide pointers, etc. Errors due to these operation will surface at runtime, not be typechecked.<p>&gt; well once someone does that let me know.<p>You can use void pointers as return types and arguments for all functions in c code. The effect is significantly less type checking while having equivalent performance."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Dynamic types have the potential to be more than \"no static types\""
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://buttondown.email/hillelwayne/archive/i-am-disappointed-by-dynamic-typing/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_gruffle",
+    "story_33790568"
+  ],
+  "author": "gruffle",
+  "children": [
+    33817790
+  ],
+  "comment_text": "The comments in the article you linked dismantle most of the arguments made.<p>From one of the comments:<p><a href=\"https:&#x2F;&#x2F;dev.to&#x2F;aussieguy&#x2F;the-non-broken-promise-of-static-typing\" rel=\"nofollow\">https:&#x2F;&#x2F;dev.to&#x2F;aussieguy&#x2F;the-non-broken-promise-of-static-ty...</a><p>&gt; The article covers a study of the same name. In it, researchers looked at 400 fixed bugs in JavaScript projects hosted on GitHub. For each bug, the researchers tried to see if adding type annotations (using TypeScript and Flow) would detect the bug. The results? A substantial 15% of bugs could be detected using type annotations. With this reduction in bugs, it&#x27;s hard to deny the value of static typing.<p>&gt; Yes, I&#x27;m sure the LOAD instructions take pictures of cats as operands via their typeless instruction sets... What in earth are you on??<p>Have you written any assembly? Assembly generally has no or very rudimentary type checking, you&#x27;re generally dealing with words&#x2F;bytes and addresses, you can arithmetically add parts of strings, divide pointers, etc. Errors due to these operation will surface at runtime, not be typechecked.<p>&gt; well once someone does that let me know.<p>You can use void pointers as return types and arguments for all functions in c code. The effect is significantly less type checking while having equivalent performance.",
+  "created_at": "2022-12-01T14:27:58Z",
+  "created_at_i": 1669904878,
+  "objectID": "33816634",
+  "parent_id": 33816176,
+  "story_id": 33790568,
+  "story_title": "Dynamic types have the potential to be more than \"no static types\"",
+  "story_url": "https://buttondown.email/hillelwayne/archive/i-am-disappointed-by-dynamic-typing/",
+  "updated_at": "2024-09-20T12:36:16Z"
+}

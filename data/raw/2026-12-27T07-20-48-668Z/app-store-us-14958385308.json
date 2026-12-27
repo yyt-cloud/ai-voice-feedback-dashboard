@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id365341220"
+    },
+    "name": {
+      "label": "AndrewOLogan"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-25T14:20:49-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14958385308"
+  },
+  "title": {
+    "label": "Great dictation, pretty horrible keyboard"
+  },
+  "content": {
+    "label": "I love dictation with Wispr Flow. I think it captures my language perfectly. It's better than any possible other solution, especially Apple's native dictation, which is horrible. However the typing on the Wispr Flow keyboard is awful. It miscaptures many of my keystrokes. The autocorrect is awful and I end up clicking a button that shows me my Wispr Flow stats when I didn't even want it. I think the Wispr team has a lot of work to improve the mobile keyboard. When they do, it will be a game changer. \nWritten with Wispr Flow dictation (if it was written with Wispr Flow keyboard, would have taken me ten times as long).",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

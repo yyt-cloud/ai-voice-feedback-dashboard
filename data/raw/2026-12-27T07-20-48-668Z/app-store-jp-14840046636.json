@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1899907441"
+    },
+    "name": {
+      "label": "ドーパミン中毒者"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-27T00:59:52-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14840046636"
+  },
+  "title": {
+    "label": "感想"
+  },
+  "content": {
+    "label": "学校の授業で言っていたことで、キーボードを変えると、中国などに打った文字が届くと言っていたからです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "1"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "1"
+  }
+}

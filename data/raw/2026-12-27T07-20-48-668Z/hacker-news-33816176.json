@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "ReflectedImage"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Here's a study:\n<a href=\"https://games.greggman.com/game/dynamic-typing-static-typing/\" rel=\"nofollow\">https://games.greggman.com/game/dynamic-typing-static-typing...</a><p>The key points are as follows:<p>* Development in Dynamically Typed Languages is faster<p>* Dynamically typed languages use less lines of code than statically typed languages by a significant margin<p>* The level of bugs is the same between Dynamically typed and Statically typed code.<p>&quot;You can write almost completely typeless, highly performant, c and assembly code,&quot;<p>Yes, I'm sure the LOAD instructions take pictures of cats as operands via their typeless instruction sets... What in earth are you on???<p>&quot;completely typeless, highly performant, c&quot;<p>well once someone does that let me know. The only thing near is Javascript and that is only faster for microbenchmarks not real programs."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Dynamic types have the potential to be more than \"no static types\""
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://buttondown.email/hillelwayne/archive/i-am-disappointed-by-dynamic-typing/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_ReflectedImage",
+    "story_33790568"
+  ],
+  "author": "ReflectedImage",
+  "children": [
+    33816634
+  ],
+  "comment_text": "Here&#x27;s a study:\n<a href=\"https:&#x2F;&#x2F;games.greggman.com&#x2F;game&#x2F;dynamic-typing-static-typing&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;games.greggman.com&#x2F;game&#x2F;dynamic-typing-static-typing...</a><p>The key points are as follows:<p>* Development in Dynamically Typed Languages is faster<p>* Dynamically typed languages use less lines of code than statically typed languages by a significant margin<p>* The level of bugs is the same between Dynamically typed and Statically typed code.<p>&quot;You can write almost completely typeless, highly performant, c and assembly code,&quot;<p>Yes, I&#x27;m sure the LOAD instructions take pictures of cats as operands via their typeless instruction sets... What in earth are you on???<p>&quot;completely typeless, highly performant, c&quot;<p>well once someone does that let me know. The only thing near is Javascript and that is only faster for microbenchmarks not real programs.",
+  "created_at": "2022-12-01T13:52:26Z",
+  "created_at_i": 1669902746,
+  "objectID": "33816176",
+  "parent_id": 33806458,
+  "story_id": 33790568,
+  "story_title": "Dynamic types have the potential to be more than \"no static types\"",
+  "story_url": "https://buttondown.email/hillelwayne/archive/i-am-disappointed-by-dynamic-typing/",
+  "updated_at": "2024-09-20T12:36:16Z"
+}

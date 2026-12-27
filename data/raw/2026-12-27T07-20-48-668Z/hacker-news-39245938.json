@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "WesolyKubeczek"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Tests trump documentation, though:<p><pre><code>      ~ perl -MJSON::XS -E 'my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);'                                                                                                   \n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:&quot;42&quot;}\n      ~ perl -MJSON::PP -E 'my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);'\n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:42}\n      ~ perl -MCpanel::JSON::XS -E 'my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);'\n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:42}\n</code></pre>\nSo it seems either the documentation is now wrong, or the assumptions about &quot;usage&quot; are wrong except for JSON::Xs (on Perl 5.32.1).<p>However, it &quot;works as documented&quot; when the implicit conversion is the other way around:<p><pre><code>      ~ perl -MCpanel::JSON::XS -E 'my $d = {foo =&gt; &quot;42&quot;}; say encode_json($d); $d-&gt;{foo} == 0; say encode_json($d);'\n    {&quot;foo&quot;:&quot;42&quot;}\n    {&quot;foo&quot;:42}\n</code></pre>\n<i>&gt; Every time someone tries to flip that, whether encoding arbitrary data structures to monomorphic values via a polymorphic visitor pattern, the smart-match experiment, or (as I already mentioned in this story's comments) polymorphic operators for data structure dereferencing, these problems occur.</i><p>Nothing in the typelessness of the language, though, makes it necessary to flip any internal state of a variable, though, any time its usage context changes. Especially if the state is readable by public API. Even in a typeless language, the &quot;primary&quot; type of the thing, if it's queryable by anything at all, should intuitively be what it's being set to by assignment or other kind of explicit mutation."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Significant features introduced for recent versions of Perl"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://sheet.shiar.nl/perl/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_WesolyKubeczek",
+    "story_39227169"
+  ],
+  "author": "WesolyKubeczek",
+  "children": [
+    39249844
+  ],
+  "comment_text": "Tests trump documentation, though:<p><pre><code>      ~ perl -MJSON::XS -E &#x27;my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);&#x27;                                                                                                   \n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:&quot;42&quot;}\n      ~ perl -MJSON::PP -E &#x27;my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);&#x27;\n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:42}\n      ~ perl -MCpanel::JSON::XS -E &#x27;my $d = {foo =&gt; 42}; say encode_json($d); $d-&gt;{foo} eq &quot;bar&quot;; say encode_json($d);&#x27;\n    {&quot;foo&quot;:42}\n    {&quot;foo&quot;:42}\n</code></pre>\nSo it seems either the documentation is now wrong, or the assumptions about &quot;usage&quot; are wrong except for JSON::Xs (on Perl 5.32.1).<p>However, it &quot;works as documented&quot; when the implicit conversion is the other way around:<p><pre><code>      ~ perl -MCpanel::JSON::XS -E &#x27;my $d = {foo =&gt; &quot;42&quot;}; say encode_json($d); $d-&gt;{foo} == 0; say encode_json($d);&#x27;\n    {&quot;foo&quot;:&quot;42&quot;}\n    {&quot;foo&quot;:42}\n</code></pre>\n<i>&gt; Every time someone tries to flip that, whether encoding arbitrary data structures to monomorphic values via a polymorphic visitor pattern, the smart-match experiment, or (as I already mentioned in this story&#x27;s comments) polymorphic operators for data structure dereferencing, these problems occur.</i><p>Nothing in the typelessness of the language, though, makes it necessary to flip any internal state of a variable, though, any time its usage context changes. Especially if the state is readable by public API. Even in a typeless language, the &quot;primary&quot; type of the thing, if it&#x27;s queryable by anything at all, should intuitively be what it&#x27;s being set to by assignment or other kind of explicit mutation.",
+  "created_at": "2024-02-03T23:48:02Z",
+  "created_at_i": 1707004082,
+  "objectID": "39245938",
+  "parent_id": 39245227,
+  "story_id": 39227169,
+  "story_title": "Significant features introduced for recent versions of Perl",
+  "story_url": "https://sheet.shiar.nl/perl/",
+  "updated_at": "2024-09-20T16:17:02Z"
+}

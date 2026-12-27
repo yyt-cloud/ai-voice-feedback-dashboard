@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/us/reviews/id79038353"
+    },
+    "name": {
+      "label": "Expatsteve22"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T07:57:49-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "2.1.1"
+  },
+  "id": {
+    "label": "14949517037"
+  },
+  "title": {
+    "label": "Great so far"
+  },
+  "content": {
+    "label": "Have been using this to try dictating articles and writing ideas.  It's intuitive and adda things like punctuation and paragraph spacing.  You still have to do some editing in places, but I anticipated that anyway.  Would recommend this to anyone who gets frustrated with the manner in which programs like Google Docs or Obsidian seem to simply run words one after the other when dictating. This allows you to use the Wispr Flow keyboard to get around that.",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/us/review?id=6497229487&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "Application"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

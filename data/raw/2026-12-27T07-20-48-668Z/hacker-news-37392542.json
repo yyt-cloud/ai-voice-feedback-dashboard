@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "vidarh"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "It wasn't all originally in C. AmigaDos infamously was originally BCPL, hence the nasty legacy of BPTR and BSTR types all of the places.<p>EDIT: To those unfamiliar, which I'm guessing is most people here, BPTR's are regular pointers shifted two bits down... BSTR's are BPTR's to a BCPL string, more commonly known as a &quot;Pascal string&quot; (single byte length as the first byte).<p>The reasoning for this is language simplicity (too much... I hate it, to be clear):<p>What in C would be array[index] is famously pretty much syntactic sugar for *(array + index). In BCPL it's !(array+index) or array!index. But whereas C is typed enough that C knows that (array + index) requires scaling index to the size of the elements of the array, BCPL is type-less. So if &quot;index&quot; is 1, array + index <i>will add 1 to the address</i> even if &quot;array&quot; holds 32 bit values.<p>Since every value is typically the size of a pointer (otherwise the typeless goes straight out the window), on M68k the elements are 4 bytes.<p>So to make (array + index) work, pointers needs to be left-shifted two bits. Then you can right-shift them two bits for any operations explicitly treating them as pointers (like &quot;!&quot;)...<p>And then everyone having to ever interface with your code from any other language will hate you for all time."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Amiga Systems Programming in 2023"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.markround.com/blog/2023/08/30/amiga-systems-programming-in-2023/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_vidarh",
+    "story_37389376"
+  ],
+  "author": "vidarh",
+  "children": [
+    37394211
+  ],
+  "comment_text": "It wasn&#x27;t all originally in C. AmigaDos infamously was originally BCPL, hence the nasty legacy of BPTR and BSTR types all of the places.<p>EDIT: To those unfamiliar, which I&#x27;m guessing is most people here, BPTR&#x27;s are regular pointers shifted two bits down... BSTR&#x27;s are BPTR&#x27;s to a BCPL string, more commonly known as a &quot;Pascal string&quot; (single byte length as the first byte).<p>The reasoning for this is language simplicity (too much... I hate it, to be clear):<p>What in C would be array[index] is famously pretty much syntactic sugar for *(array + index). In BCPL it&#x27;s !(array+index) or array!index. But whereas C is typed enough that C knows that (array + index) requires scaling index to the size of the elements of the array, BCPL is type-less. So if &quot;index&quot; is 1, array + index <i>will add 1 to the address</i> even if &quot;array&quot; holds 32 bit values.<p>Since every value is typically the size of a pointer (otherwise the typeless goes straight out the window), on M68k the elements are 4 bytes.<p>So to make (array + index) work, pointers needs to be left-shifted two bits. Then you can right-shift them two bits for any operations explicitly treating them as pointers (like &quot;!&quot;)...<p>And then everyone having to ever interface with your code from any other language will hate you for all time.",
+  "created_at": "2023-09-05T14:57:06Z",
+  "created_at_i": 1693925826,
+  "objectID": "37392542",
+  "parent_id": 37391537,
+  "story_id": 37389376,
+  "story_title": "Amiga Systems Programming in 2023",
+  "story_url": "https://www.markround.com/blog/2023/08/30/amiga-systems-programming-in-2023/",
+  "updated_at": "2025-05-26T19:25:00Z"
+}

@@ -1,0 +1,43 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "bluetomcat"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I'm doing a lot of C in the last 15 years, and have never seen usage of &quot;auto&quot; in any codebase. It's an ancient way to declare a local variable from the early &quot;typeless&quot; days of C."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Modern C for Fedora (and the World)"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://lwn.net/Articles/954018/"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_bluetomcat",
+    "story_38729278"
+  ],
+  "author": "bluetomcat",
+  "children": [
+    38733013,
+    38734462
+  ],
+  "comment_text": "I&#x27;m doing a lot of C in the last 15 years, and have never seen usage of &quot;auto&quot; in any codebase. It&#x27;s an ancient way to declare a local variable from the early &quot;typeless&quot; days of C.",
+  "created_at": "2023-12-22T10:06:07Z",
+  "created_at_i": 1703239567,
+  "objectID": "38732737",
+  "parent_id": 38732524,
+  "story_id": 38729278,
+  "story_title": "Modern C for Fedora (and the World)",
+  "story_url": "https://lwn.net/Articles/954018/",
+  "updated_at": "2024-09-20T15:58:40Z"
+}

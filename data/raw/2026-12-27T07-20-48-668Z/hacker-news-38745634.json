@@ -1,0 +1,39 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "chmod600"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "The concept of memory address needs to make sense, first. The idea that memory is a big array of typeless bytes, and that all data exists in there somewhere. That an address is just an array index into memory, and you can use it to point to the first byte of an integer or struct or string or whatever.<p>I mean, it kind of makes sense but it's not obvious."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "Most 16-year-olds don't have servers in their rooms"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://varun.ch/server"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_chmod600",
+    "story_38710318"
+  ],
+  "author": "chmod600",
+  "comment_text": "The concept of memory address needs to make sense, first. The idea that memory is a big array of typeless bytes, and that all data exists in there somewhere. That an address is just an array index into memory, and you can use it to point to the first byte of an integer or struct or string or whatever.<p>I mean, it kind of makes sense but it&#x27;s not obvious.",
+  "created_at": "2023-12-23T16:53:31Z",
+  "created_at_i": 1703350411,
+  "objectID": "38745634",
+  "parent_id": 38743518,
+  "story_id": 38710318,
+  "story_title": "Most 16-year-olds don't have servers in their rooms",
+  "story_url": "https://varun.ch/server",
+  "updated_at": "2024-09-20T16:00:08Z"
+}

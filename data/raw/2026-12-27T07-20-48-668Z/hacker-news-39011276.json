@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "ncruces"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "I don't find a DB that losslessly stores what I told it to store regardless of types worrying at all.<p>So in fact AFAIC the misfeature of SQLite is not that it's typeless, IMO, rather it's that it has this notion of NUMERIC affinity that's all but lossless.<p>E.g. SQLite has a decimal extension that allows you to work with decimal numbers represented as TEXT, and so is appropriate to handle money without rounding issues. However, if you have a column where the declared type is DECIMAL, MONEY, NUMBER, NUMERIC or whatever it will have NUMERIC affinity. Then if you store a textual decimal number to it, it will deduce it looks like a FLOAT and convert, loosing precision.<p>Your only solution is to use BLOB affinity (declare no type), which is what I do, most of the time."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "SQLite 3.45 released with JSONB support"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://www.sqlite.org/changes.html#version_3_45_0"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_ncruces",
+    "story_39004963"
+  ],
+  "author": "ncruces",
+  "children": [
+    39012573
+  ],
+  "comment_text": "I don&#x27;t find a DB that losslessly stores what I told it to store regardless of types worrying at all.<p>So in fact AFAIC the misfeature of SQLite is not that it&#x27;s typeless, IMO, rather it&#x27;s that it has this notion of NUMERIC affinity that&#x27;s all but lossless.<p>E.g. SQLite has a decimal extension that allows you to work with decimal numbers represented as TEXT, and so is appropriate to handle money without rounding issues. However, if you have a column where the declared type is DECIMAL, MONEY, NUMBER, NUMERIC or whatever it will have NUMERIC affinity. Then if you store a textual decimal number to it, it will deduce it looks like a FLOAT and convert, loosing precision.<p>Your only solution is to use BLOB affinity (declare no type), which is what I do, most of the time.",
+  "created_at": "2024-01-16T09:28:55Z",
+  "created_at_i": 1705397335,
+  "objectID": "39011276",
+  "parent_id": 39009350,
+  "story_id": 39004963,
+  "story_title": "SQLite 3.45 released with JSONB support",
+  "story_url": "https://www.sqlite.org/changes.html#version_3_45_0",
+  "updated_at": "2024-09-20T16:08:50Z"
+}

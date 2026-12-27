@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1765419975"
+    },
+    "name": {
+      "label": "とりにくっぴー"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-11-28T16:26:58-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.6"
+  },
+  "id": {
+    "label": "14847320397"
+  },
+  "title": {
+    "label": "結構いい"
+  },
+  "content": {
+    "label": "海外のアプリって聞いて１回やめようと思ったけど普通のキーボードがバグり散らかしてて打ちにくかったからやっぱりしめじがいちばん（？）",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

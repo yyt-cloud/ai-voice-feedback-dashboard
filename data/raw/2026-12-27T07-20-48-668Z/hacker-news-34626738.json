@@ -1,0 +1,42 @@
+{
+  "_highlightResult": {
+    "author": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "bluetomcat"
+    },
+    "comment_text": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "This confirms that it was conceived pretty much as a typeless language. The purpose of &quot;char&quot; was to be able to process byte-addressed strings character by character, and to do byte-sized pointer arithmetic without any runtime conversions. For most other purposes, &quot;int&quot; was the machine word. Hence the weak typing and the odd conversion and promotion rules between &quot;char&quot; and &quot;int&quot;."
+    },
+    "story_title": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "C was not created as an abstract machine"
+    },
+    "story_url": {
+      "matchLevel": "none",
+      "matchedWords": [],
+      "value": "https://utcc.utoronto.ca/~cks/space/blog/programming/CAsAbstractMachine"
+    }
+  },
+  "_tags": [
+    "comment",
+    "author_bluetomcat",
+    "story_34623007"
+  ],
+  "author": "bluetomcat",
+  "children": [
+    34627092
+  ],
+  "comment_text": "This confirms that it was conceived pretty much as a typeless language. The purpose of &quot;char&quot; was to be able to process byte-addressed strings character by character, and to do byte-sized pointer arithmetic without any runtime conversions. For most other purposes, &quot;int&quot; was the machine word. Hence the weak typing and the odd conversion and promotion rules between &quot;char&quot; and &quot;int&quot;.",
+  "created_at": "2023-02-02T14:14:33Z",
+  "created_at_i": 1675347273,
+  "objectID": "34626738",
+  "parent_id": 34625685,
+  "story_id": 34623007,
+  "story_title": "C was not created as an abstract machine",
+  "story_url": "https://utcc.utoronto.ca/~cks/space/blog/programming/CAsAbstractMachine",
+  "updated_at": "2024-09-20T13:12:40Z"
+}
