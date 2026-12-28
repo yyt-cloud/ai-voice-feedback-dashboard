@@ -1,0 +1,29 @@
+{
+  "id": "e981e355-29f9-4628-93da-30923de14a6a",
+  "userName": "Mayar Aljabari",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXNPmmhqqbt0wg3_cOjvxBDcedJIKu1aVyrz1yaulycrrX0tBI",
+  "date": "2026-12-22T11:54:32.571Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=e981e355-29f9-4628-93da-30923de14a6a",
+  "title": null,
+  "text": "good",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

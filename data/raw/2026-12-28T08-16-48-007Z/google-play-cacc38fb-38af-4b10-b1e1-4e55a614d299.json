@@ -1,0 +1,29 @@
+{
+  "id": "cacc38fb-38af-4b10-b1e1-4e55a614d299",
+  "userName": "सळीलः नायकः",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWRp9Ov1PJWLRKVjQ5TzKBbmWdvFogzFeF13u1YGMYeEq6SUPo",
+  "date": "2026-12-23T16:55:40.380Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=cacc38fb-38af-4b10-b1e1-4e55a614d299",
+  "title": null,
+  "text": "सुगुणाय भवेत्।",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}
