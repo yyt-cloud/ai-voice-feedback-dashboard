@@ -1,0 +1,29 @@
+{
+  "id": "48b14c86-4837-4c60-8a4a-8752c0ca4e90",
+  "userName": "藤野恵美",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjV0Hh2Tkjwf_Y64VXVknCujtv9upX6SyuEaJxwvwxTOPUPFKvY",
+  "date": "2026-12-08T20:53:36.155Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=48b14c86-4837-4c60-8a4a-8752c0ca4e90",
+  "title": null,
+  "text": "カーソル変換が 上手く打てない時がある、 例えば“は“行を打ったら 一気に“へ“にいってしまうように 頭おかしくなって私に何を 打たせようとしてんだって　 感じてきてストレスになる もうSimeji辞めようかな…。",
+  "replyDate": "2026-12-17T10:17:24.745Z",
+  "replyText": "レビューをお寄せいただきありがとうございます。「は」行を入力しようとした際に意図せず「へ」が入力されてしまうことがあるとのこと、申し訳ございません。\n\nフリックの誤認識が起きている可能性がございます。詳しい状況を確認するため、お手数ですが、Simejiアプリ内の「設定」＞「お問い合わせ」から、お使いの機種と、起きやすい操作の状況をお知らせいただけますでしょうか。入力の様子を撮影した画面録画があれば、あわせてお送りいただけますと幸いです。\n\nいただいた内容は開発チームに共有し、改善の参考にさせていただきます。",
+  "version": "23.7",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    }
+  ]
+}

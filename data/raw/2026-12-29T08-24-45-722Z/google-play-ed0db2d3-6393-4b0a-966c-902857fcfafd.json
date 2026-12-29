@@ -1,0 +1,16 @@
+{
+  "id": "ed0db2d3-6393-4b0a-966c-902857fcfafd",
+  "userName": "矢次清人",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVmYeCQMXiKyzr_7LxOd-sC56H3ITYOlmESbgoT9ikaqcyQbihd",
+  "date": "2026-12-13T02:04:58.220Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=ed0db2d3-6393-4b0a-966c-902857fcfafd",
+  "title": null,
+  "text": "Playストアアプリでワードを入力しようとすると「With」とか自分に興味のないアプリ名がおすすめに表示されて地味にストレス。こういう機能は即刻廃止していただきたい。",
+  "replyDate": "2026-12-17T10:12:14.660Z",
+  "replyText": "レビューをお寄せいただきありがとうございます。検索欄でのおすすめ表示でご不快な思いをさせてしまい、申し訳ございません。\n\nこちらの表示は、以下の手順でオフにすることが可能です。\nSimejiアプリ →「設定」→「入力補助」→「学習しない、通信しない設定」→「キーボードサジェスト」をオフ\n\nまた、開発チームに共有し、今後の改善の参考とさせていただきます。",
+  "version": "23.8",
+  "thumbsUp": 0,
+  "criterias": []
+}
