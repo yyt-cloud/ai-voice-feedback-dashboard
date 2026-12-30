@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1840147703"
+    },
+    "name": {
+      "label": "♡𝑳‌𝑶‌𝑽‌𝑬♡"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T23:23:03-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14968105986"
+  },
+  "title": {
+    "label": "Simejiは使いやすいけど…"
+  },
+  "content": {
+    "label": "Simejiはいろんな絵文字や、キーボード設定などいろいろな機能があって便利なんですけど、VIPなどがあって使えないキーボード着せ替えがあり、その辺がちょと気になってレビューに書かせてもらいました。\n参考にして頂けると嬉しいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

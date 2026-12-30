@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id937734731"
+    },
+    "name": {
+      "label": "結 -YOU-"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T01:59:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14948380103"
+  },
+  "title": {
+    "label": "3️⃣1️⃣5️⃣‼️"
+  },
+  "content": {
+    "label": "自分がやりたいことをすぐできる",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

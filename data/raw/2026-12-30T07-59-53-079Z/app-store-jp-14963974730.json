@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1581572220"
+    },
+    "name": {
+      "label": "jwvぇbぅdl、んwybw"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-26T23:51:16-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14963974730"
+  },
+  "title": {
+    "label": "最高👍"
+  },
+  "content": {
+    "label": "キーボードやキータッチ音が自分の好みに合わせて作成したり、選んだりできて文字を打ち込む時に好みでは無い地味なキーボードじゃないので、とても良いアプリです。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1718080031"
+    },
+    "name": {
+      "label": "はりねずち"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T06:42:34-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14965138679"
+  },
+  "title": {
+    "label": "好きな絵柄にできる！"
+  },
+  "content": {
+    "label": "正直Simeji入れてなかった頃なんかキーボードが寂しいなーって思った時Simejiを紹介してる人がいて私も入れてみよ！ってなって、開いた時は色んな種類のキーボードがあるんだ！と思いました！私がいちばん驚いたのは、好きな柄にできることです！それが一番驚きました！とても愛用してます！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

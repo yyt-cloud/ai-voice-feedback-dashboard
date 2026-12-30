@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1712448408"
+    },
+    "name": {
+      "label": "ふぇふぇあ！MARETU さん！？！？"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-23T05:20:00-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14948961947"
+  },
+  "title": {
+    "label": "✌🏻👁️👅👁️✌🏻🪳🐾👊🏻"
+  },
+  "content": {
+    "label": "これって中国的な（？やつなんですよね\n大丈夫なんですか\n\n使ってみると、キーボードを打つときの音が気持ちよさすぎて萎えてます。\nストレス発散してください",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

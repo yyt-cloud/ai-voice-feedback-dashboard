@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2004452942"
+    },
+    "name": {
+      "label": "みー.ᐟ𝜗𝜚˚⋆𖧷 ⁺."
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T22:51:36-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14955800804"
+  },
+  "title": {
+    "label": "使いやすい！"
+  },
+  "content": {
+    "label": "初心者にも使いやすい！レビュー打ってる時もSimeji使ってます笑笑\nჱ̒⸝⸝•̀֊•́⸝⸝)ฅ^ ̳• ·̫ • ̳^ฅ可愛いだけじゃなくて、バリエーション多くて、もう当たり前になってる！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

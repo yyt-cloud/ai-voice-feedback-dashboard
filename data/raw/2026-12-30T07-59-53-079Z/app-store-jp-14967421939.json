@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1559950823"
+    },
+    "name": {
+      "label": "fhedem"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T18:41:48-07:00"
+  },
+  "im:rating": {
+    "label": "2"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14967421939"
+  },
+  "title": {
+    "label": "まじで不便で使いにくい"
+  },
+  "content": {
+    "label": "AI役に立たないし友達に送られるSimejiの絵文字の顔がすんごいムカつく\n変換しようとしただけなのに絵文字出てきて上手く変換できない\n通訳が間違えすぎて不便すぎて使えない\nAIも通訳も絶対使うことない\n機能多すぎるし説明もないからどう使えばいいかわかんない\n他の人がキーボードに設定して追加した言葉が自分のキーボードにも出てきて邪魔",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

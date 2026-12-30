@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1820980740"
+    },
+    "name": {
+      "label": "kh_531"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-28T18:07:14-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14971635412"
+  },
+  "title": {
+    "label": "キーの音を増やして欲しい！"
+  },
+  "content": {
+    "label": "いいのはたくさんあるんですが、正直に言うともっと増やして欲しいです！自分の願望ですが、例えば重めのコトコト音とか……🙇‍♀️",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}
