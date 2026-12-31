@@ -1,0 +1,29 @@
+{
+  "id": "73656140-2c92-49ed-b148-e87da2a8d89b",
+  "userName": "Mohammed salemi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVPRmc4mobNhKvO7JiFx5lScjxdb46AbgJk9a3X5e-TvfYGt0eCWA",
+  "date": "2026-12-29T18:16:46.195Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=73656140-2c92-49ed-b148-e87da2a8d89b",
+  "title": null,
+  "text": "For English speakers, this app works perfectly, but for other languages like Arabic, it's not working that well. Most of the time, I have to correct what it has already written, and that doubles the work. I hope it gets better because, for me, it's like the Android voice keyboard already.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    }
+  ]
+}
