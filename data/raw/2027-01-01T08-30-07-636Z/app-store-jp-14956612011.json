@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id431633881"
+    },
+    "name": {
+      "label": "名無しの嵐ちゃん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-25T04:34:45-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14956612011"
+  },
+  "title": {
+    "label": "おっと"
+  },
+  "content": {
+    "label": "長年愛用させていただいています。\nインスタやXのDMにて不具合が生じておりますので、確認していただきたいです。\n\nよろしくお願いいたします。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

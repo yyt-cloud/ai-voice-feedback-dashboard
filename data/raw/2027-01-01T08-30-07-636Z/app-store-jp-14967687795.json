@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id482967498"
+    },
+    "name": {
+      "label": "なあぼぼ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T20:21:33-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14967687795"
+  },
+  "title": {
+    "label": "予測変換で広告が出てくるキーボードを打つ時音声入力を押してしまう"
+  },
+  "content": {
+    "label": "予測変換で広告がいっぱい出てきます間違えて押すし、出てきたらその広告に出てくる、商品とかサービスは絶対買いません不愉快\nそしてフリック入力してると音声入力のボタンをしょっちゅう押してしまいます要らないので消して欲しいです音声入力おすとアプリにわざわざ移行する\n\n早く改善して貰えませんか？何年も前からこのレビュー書いてるのですが",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

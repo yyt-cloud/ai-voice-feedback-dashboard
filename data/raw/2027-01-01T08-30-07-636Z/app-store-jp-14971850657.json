@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1388167293"
+    },
+    "name": {
+      "label": "まっちゃまるまる"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-28T19:19:31-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14971850657"
+  },
+  "title": {
+    "label": "いいです！"
+  },
+  "content": {
+    "label": "自分的にはとてもいいと思います、Simeji絵師さんが作ったものもいいやつばっかだし写真で自由なものも作れて最高です\naiが文書をサポートしてくれてとても助かります！\n上から目線で申し訳ないですがひとつ言うなら有料のキーボードを減らして欲しいと思いました、Simejiさんからしたら収入が減るから仕方ないと思いますが、、、\nそれでも無料のものも沢山あるのでとても満足でした！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

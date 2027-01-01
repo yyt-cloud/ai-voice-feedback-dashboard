@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1978039043"
+    },
+    "name": {
+      "label": "佐野勇斗壁紙"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T05:50:40-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14977856917"
+  },
+  "title": {
+    "label": "Simeji部のアンチ"
+  },
+  "content": {
+    "label": "Simeji部のアンチをどうにかして欲しいです！\nそれ以外はなんも無いです！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

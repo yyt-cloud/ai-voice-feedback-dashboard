@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1998890650"
+    },
+    "name": {
+      "label": "‎ ポチャ(՞ ܸ.ˬ. ܸ՞)"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T19:03:20-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14980474033"
+  },
+  "title": {
+    "label": "使いやすいです！"
+  },
+  "content": {
+    "label": "このアプリ、とっても使いやすいです！でも、自分の写真などを使って自分のキーボードをら作る時は1枚の写真だとできるのですが、4枚までできるのに、出来上がって｢完了｣を押すと、課金になってしまう画面がでてきてつくれませんでした。\nまた、使いたいキーボードに変えても次の日、普通のこのアプリを使う前のキーボードに戻ってしまいます💦！\nでも、良いところもたくさんあります！\nたくさんのキーボードがあって、可愛くできてうれしいです！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

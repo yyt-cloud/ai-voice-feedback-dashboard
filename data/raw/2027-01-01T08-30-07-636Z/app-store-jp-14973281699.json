@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2002569900"
+    },
+    "name": {
+      "label": "エフェリン"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-29T04:31:29-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14973281699"
+  },
+  "title": {
+    "label": "初めてこういうのをいれて"
+  },
+  "content": {
+    "label": "私はこういうアプリを入れたことがないけど、無料でこれはすごいとおもいます！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

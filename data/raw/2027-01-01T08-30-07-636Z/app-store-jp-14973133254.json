@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1630033597"
+    },
+    "name": {
+      "label": "kithi _chitose"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-29T03:44:03-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14973133254"
+  },
+  "title": {
+    "label": "着せ替えについて"
+  },
+  "content": {
+    "label": "自分で作ったキーボードに設定して、横画面にすると初期のキーボードのようなものになるのが少しあれだなと思います。でも、ほかの機能には満足しています。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

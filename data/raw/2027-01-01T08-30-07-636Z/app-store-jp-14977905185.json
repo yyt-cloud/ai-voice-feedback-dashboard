@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1725091892"
+    },
+    "name": {
+      "label": "るるりーる"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T06:04:13-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14977905185"
+  },
+  "title": {
+    "label": "自作キーボード作成後の変更"
+  },
+  "content": {
+    "label": "すっごく便利なのですが、\n自作キーボードを作ってフォントなどの変更がしたいのにできなく、また新たにキーボードを作る羽目になっています。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

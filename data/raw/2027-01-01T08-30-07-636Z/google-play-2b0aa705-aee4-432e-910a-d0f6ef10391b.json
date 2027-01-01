@@ -1,0 +1,29 @@
+{
+  "id": "2b0aa705-aee4-432e-910a-d0f6ef10391b",
+  "userName": "ezatullah hussaini",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXMjgunx3nSiZn-NS0CKxgJz0D0fCLTK1BbZ1o6S6BC96_AaXY",
+  "date": "2026-12-30T05:44:07.696Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=2b0aa705-aee4-432e-910a-d0f6ef10391b",
+  "title": null,
+  "text": "Wispr Flow is honestly one of the best apps I've ever used! I love how carefully it listens to what I'm saying and turns my words into text. One of my favorite things is that when I change my mind halfway through a sentence, it understands and changes the text to what I actually meant to say. It doesn't keep the old words I said before or include things I didn't mean to say. It follows what I'm saying NOW, not what I said a few seconds ago❤️",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_file_sharing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1224308643"
+    },
+    "name": {
+      "label": "希望だーん"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T20:29:14-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14980710976"
+  },
+  "title": {
+    "label": "凄い"
+  },
+  "content": {
+    "label": "イベントやってほしい",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

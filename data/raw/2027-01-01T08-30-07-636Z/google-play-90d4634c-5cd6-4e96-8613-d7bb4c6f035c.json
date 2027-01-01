@@ -1,0 +1,29 @@
+{
+  "id": "90d4634c-5cd6-4e96-8613-d7bb4c6f035c",
+  "userName": "Ahiyan Arko",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXeh8acqOPDWkY1wGQGk9Lyp2DwOgcb_yAe-TGlTGlMZjJuchcy",
+  "date": "2026-12-30T16:14:38.825Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=90d4634c-5cd6-4e96-8613-d7bb4c6f035c",
+  "title": null,
+  "text": "The experience using this app was great! It always popped up and helped the most with emails, presentation and text messages. No problems for me and I loved the smoothness and the apps ability to work with every app.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_stability",
+      "rating": 1
+    }
+  ]
+}

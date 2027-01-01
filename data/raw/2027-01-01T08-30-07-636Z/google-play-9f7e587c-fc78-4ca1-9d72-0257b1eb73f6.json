@@ -1,0 +1,29 @@
+{
+  "id": "9f7e587c-fc78-4ca1-9d72-0257b1eb73f6",
+  "userName": "Michael Bass",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVEhyKV946s9pAKRxyDgwIapuJZZ8jJfU3HoG9UKbOAuZUXIojGsQ",
+  "date": "2026-12-30T18:06:30.631Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=9f7e587c-fc78-4ca1-9d72-0257b1eb73f6",
+  "title": null,
+  "text": "It didn't even work first of all. All this does is create a floating bubbles shortcut that you click and nothing happens. Besides why would it not be a keyboard like any other app. You should just click the globe in the bottom right corner to select the keyboard you desire whispr flow being one of those",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 2
+    }
+  ]
+}

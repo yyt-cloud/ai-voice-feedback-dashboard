@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id632957311"
+    },
+    "name": {
+      "label": "んだ1096"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-29T15:30:10-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14975514848"
+  },
+  "title": {
+    "label": "本当なの？"
+  },
+  "content": {
+    "label": "情報漏えいしてるのって…\nここはダダ漏れって聞いたよ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

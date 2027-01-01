@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id548648924"
+    },
+    "name": {
+      "label": "ブトほ"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-28T18:43:36-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14971745351"
+  },
+  "title": {
+    "label": "ゴミ化した"
+  },
+  "content": {
+    "label": "定型分が使いづらくなりました。音声入力いりません。戻せや",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

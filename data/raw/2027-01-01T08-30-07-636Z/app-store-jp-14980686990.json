@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1909709826"
+    },
+    "name": {
+      "label": "すすすば"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T20:20:12-07:00"
+  },
+  "im:rating": {
+    "label": "4"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14980686990"
+  },
+  "title": {
+    "label": "たまにバグったり"
+  },
+  "content": {
+    "label": "すごく可愛い着せ替えがあるけど、ある時フルアクセルしてるのにアプリが使えなくて困りました。時々普通のキーボードに戻ったりするのでそこを改善してほしいです",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

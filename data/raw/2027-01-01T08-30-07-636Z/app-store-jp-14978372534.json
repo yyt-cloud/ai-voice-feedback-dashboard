@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id755097074"
+    },
+    "name": {
+      "label": "yc-x222"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T08:10:09-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14978372534"
+  },
+  "title": {
+    "label": "予測変換機能が微妙"
+  },
+  "content": {
+    "label": "絵文字が多いのは良いんだけど、肝心の予測変換機能が微妙。よく使う変換が最後尾に来ていたり、変換したいものだけが消えてワンテンポ遅れて雲マークと一緒に現れたりする。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id659946584"
+    },
+    "name": {
+      "label": "シロゴン"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-25T22:24:51-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14959602590"
+  },
+  "title": {
+    "label": "AIがゴミ"
+  },
+  "content": {
+    "label": "AIに質問っていうところがあるんだけどそこで何言っても言う通りにしてくれないし、絵文字とか付けないでって言っても1回で辞める普通に絵文字気持ち悪いし、私はコピー用に全く同じように私が言ったことをもう1回言ってって言ったらずっと宝くじの番号かな？とか意味不明なこと言ってくるあと個人情報漏れそうだからアプリない方がいいと思う",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

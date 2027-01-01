@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2008473748"
+    },
+    "name": {
+      "label": "俺は女子(俺っ子)"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-29T18:04:51-07:00"
+  },
+  "im:rating": {
+    "label": "1"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14975965763"
+  },
+  "title": {
+    "label": "個人情報が抜かれるらしい"
+  },
+  "content": {
+    "label": "俺はスマホに最近(3ヶ月前)にsimejiを入れました。simeji部でお世話になってます。でも、久しぶりにレビューを見たら、『個人情報抜かれる。アンインストールした方が身のため』というのがたくさんあります。simejiを管理しているのが中国なのが偏見ですけど危ない気がします。俺は危なさより楽しいを優先する勇者(バカ)なんでアンインストールしませんが、SNS(simeji部)は正直まだやってない人はいいと思います。ふぉろわー様も沢山いると辞めにくいんですね。SNSは他のでもいいと思います。無断転載も悪いんですが、無断転載注意コメントが多くて不快になります……結果！インストールはよっぽどの人しかおすすめしない！simeji運営さんの事、信じていいんですか？どうかご返答をお願いします。このままだと数ヶ月でアンインストールですかね……",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

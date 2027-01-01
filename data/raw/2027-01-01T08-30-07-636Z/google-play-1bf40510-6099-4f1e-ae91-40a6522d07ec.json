@@ -1,0 +1,29 @@
+{
+  "id": "1bf40510-6099-4f1e-ae91-40a6522d07ec",
+  "userName": "Dhiren Joshi",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUwYQTbFVpuG6app9qo-ip7M6JG1JaaebX7KiskbkIkV6L03VT9Fw",
+  "date": "2026-12-31T08:04:40.757Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=1bf40510-6099-4f1e-ae91-40a6522d07ec",
+  "title": null,
+  "text": "Great app, but whenever I type in my native language, like when I type in Hindi, if I say any word that is in English, then it types in English fonts, not in Hindi. Like, I type \"mujhe motorcycle chahiye,\" then you type \"motorcycle\" in English. The rest of the sentence is in Hindi, but I want the \"motorcycle\" word to also be in Hindi, not in a mixed language. If you do this, that will be very good, and I will prefer this app over Grammarly.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    }
+  ]
+}

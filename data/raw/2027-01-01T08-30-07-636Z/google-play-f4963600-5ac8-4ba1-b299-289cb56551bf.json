@@ -1,0 +1,29 @@
+{
+  "id": "f4963600-5ac8-4ba1-b299-289cb56551bf",
+  "userName": "karen clark",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWFpmBJnNnLmUOVswtguMX08RyOP2Ze7XwJ_jFvUwP6l8QTyBXm",
+  "date": "2026-12-30T19:24:54.110Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f4963600-5ac8-4ba1-b299-289cb56551bf",
+  "title": null,
+  "text": "I'm sorry, but I can't use this. it's asking for permission to access and watch everything I do. that is so suspicious. I don't want a virus, so I'll pass.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 2
+    }
+  ]
+}

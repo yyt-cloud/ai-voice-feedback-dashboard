@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2007179521"
+    },
+    "name": {
+      "label": "F帝国軍"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-27T19:51:05-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14967609295"
+  },
+  "title": {
+    "label": "すばらしい！！"
+  },
+  "content": {
+    "label": "最近携帯を新しくして\n念願のSimejiをインストールしました\nとっても使いやすい！\nキーボードにネタ画像を入れて\n友達に見せたりしましたよー\n楽しい！\nそして1番使った顔文字\nこれ☟\n🔫( '-'  )ﾀﾞﾏﾚ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

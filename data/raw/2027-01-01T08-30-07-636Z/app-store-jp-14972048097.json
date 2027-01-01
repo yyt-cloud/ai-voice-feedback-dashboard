@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1717002336"
+    },
+    "name": {
+      "label": "しいさや"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-28T20:31:22-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14972048097"
+  },
+  "title": {
+    "label": "中国語の漢字が増えた"
+  },
+  "content": {
+    "label": "単漢字変換で今まで出ていた語句がなくなったり、中国語が増えている気がするので削除します。長らくお世話になりました。",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

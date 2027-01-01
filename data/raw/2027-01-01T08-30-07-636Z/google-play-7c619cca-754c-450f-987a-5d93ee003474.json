@@ -1,0 +1,29 @@
+{
+  "id": "7c619cca-754c-450f-987a-5d93ee003474",
+  "userName": "nishchal",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIHt2HLF1EEpuNB8o5K3jJs_w29wraCxr5Pu4h7T_7MEWdR2Q=mo",
+  "date": "2026-12-30T04:14:44.466Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=7c619cca-754c-450f-987a-5d93ee003474",
+  "title": null,
+  "text": "in india we talk in Hindi what we type in English if I talk in Hindi this is typing in Hindi that I don't like",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_messaging",
+      "rating": 3
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "1193e32d-4887-45a3-955a-38e8a1fca343",
+  "userName": "しぷ",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjXfvElt5VlvASYbl4efUGVJyqdinIsvcHEfNN7nb8B3r7z4SwE",
+  "date": "2026-12-30T14:01:06.630Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.adamrocker.android.input.simeji&reviewId=1193e32d-4887-45a3-955a-38e8a1fca343",
+  "title": null,
+  "text": "着せ替えの自由度が高くて可愛いし特殊な絵文字も打てるから最高 キーボード着せ替えはやっぱりSimejiにかぎる ただ、スペイン語も打てるようにしてほしい",
+  "replyDate": null,
+  "replyText": null,
+  "version": "23.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 3
+    }
+  ]
+}

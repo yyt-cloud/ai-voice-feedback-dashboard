@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1790488572"
+    },
+    "name": {
+      "label": "明太子マヨネーズのり"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T18:26:00-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14980365339"
+  },
+  "title": {
+    "label": "まじ最高ー！"
+  },
+  "content": {
+    "label": "自分の気分で好きなのに変えられて、\nどこでも出来るし、困った絵文字とか、\n変換に出してくれたり、\n１回打ったら変換に読み込んどいてくれるから\n何回も打つのに手間がない！！\nキーボードも友達とお揃いとかにできて、\n写真も付けれるし最高です！！\nまじで、みんな1回使った方がいいと思う！\nキーボードに思い出入れるのもいいよー！",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1992486210"
+    },
+    "name": {
+      "label": "大日本帝国(朝飛)"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-24T07:53:36-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.7.2"
+  },
+  "id": {
+    "label": "14953491807"
+  },
+  "title": {
+    "label": "最高の友"
+  },
+  "content": {
+    "label": "Simejiは、\n好きなものを自由に買えられるし\n種類がとても多くて最高です😀",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

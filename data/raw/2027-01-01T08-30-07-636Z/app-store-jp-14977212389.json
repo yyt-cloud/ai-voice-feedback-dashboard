@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id1322801829"
+    },
+    "name": {
+      "label": "🅈🅄🄺"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-30T02:21:43-07:00"
+  },
+  "im:rating": {
+    "label": "3"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14977212389"
+  },
+  "title": {
+    "label": "課金強いられる"
+  },
+  "content": {
+    "label": "前までキーボード内上部にあった【定型文】がちょくちょく移動したりしてたけど、まだ上部にあったから、設定してないのに勝手に移動してたのはいいんだけど…💧\nついに上部から無くなったからすごい悲しい😭\n運営さんが勝手に移動＆なくすのやめてください。\n\nコンパネのカスタマイズ(上部の所をカスタマイズ出来るやつ)をVIP制にしないでほしい…💧\n\nすごく1〜2年前から愛用してるのでカスタマイズ無料にしていただきたい🥀😕",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

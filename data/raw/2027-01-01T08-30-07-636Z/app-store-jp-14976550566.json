@@ -1,0 +1,50 @@
+{
+  "author": {
+    "uri": {
+      "label": "https://itunes.apple.com/jp/reviews/id2008531554"
+    },
+    "name": {
+      "label": "パトリック（｡･ω･｡）"
+    },
+    "label": ""
+  },
+  "updated": {
+    "label": "2026-12-29T21:45:32-07:00"
+  },
+  "im:rating": {
+    "label": "5"
+  },
+  "im:version": {
+    "label": "17.8"
+  },
+  "id": {
+    "label": "14976550566"
+  },
+  "title": {
+    "label": "まじ☆+☆)/ｻｲｯｺｰ"
+  },
+  "content": {
+    "label": "こんなアプリ作れんのﾃﾝ(ง ˙˘˙ )วｻｲ",
+    "attributes": {
+      "type": "text"
+    }
+  },
+  "link": {
+    "attributes": {
+      "rel": "related",
+      "href": "https://itunes.apple.com/jp/review?id=899997582&type=Purple%20Software"
+    }
+  },
+  "im:voteSum": {
+    "label": "0"
+  },
+  "im:contentType": {
+    "attributes": {
+      "term": "Application",
+      "label": "アプリケーション"
+    }
+  },
+  "im:voteCount": {
+    "label": "0"
+  }
+}

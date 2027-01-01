@@ -1,0 +1,29 @@
+{
+  "id": "f35022fb-b129-4bd8-9dd8-dcce13efccb6",
+  "userName": "Devanshi Yadav",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocITHcvxH03NBwYkuFkmKPkptgcIFA67KK_YZPwd__2aqfZvoA=mo",
+  "date": "2026-12-29T10:53:15.174Z",
+  "score": 1,
+  "scoreText": "1",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=f35022fb-b129-4bd8-9dd8-dcce13efccb6",
+  "title": null,
+  "text": "I dont rlly like because i hate these ads",
+  "replyDate": null,
+  "replyText": null,
+  "version": null,
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_usability",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 1
+    }
+  ]
+}
