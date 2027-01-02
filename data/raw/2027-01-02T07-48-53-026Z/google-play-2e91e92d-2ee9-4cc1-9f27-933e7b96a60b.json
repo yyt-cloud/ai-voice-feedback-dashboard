@@ -1,0 +1,29 @@
+{
+  "id": "2e91e92d-2ee9-4cc1-9f27-933e7b96a60b",
+  "userName": "joel sanchez",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWtIjQz9heAIb08jsWeZF957Qv7FUMpl1FNyD6X6ddgVsNfOPIz",
+  "date": "2026-12-30T18:53:11.672Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=2e91e92d-2ee9-4cc1-9f27-933e7b96a60b",
+  "title": null,
+  "text": "it's not unlimited, the ad líes.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_performance",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

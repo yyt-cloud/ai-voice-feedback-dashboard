@@ -1,0 +1,29 @@
+{
+  "id": "ac753658-a8aa-400e-816d-87ad758cf679",
+  "userName": "divyanshu",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUU16Nx8UTOwkoDANVKj-q3OjTCNB5MoJp67D9aeSbhU0DTlR2O",
+  "date": "2026-12-30T14:02:53.490Z",
+  "score": 4,
+  "scoreText": "4",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=ac753658-a8aa-400e-816d-87ad758cf679",
+  "title": null,
+  "text": "loved it but its kinda expensive",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 1
+    },
+    {
+      "criteria": "vaf_app_quality_ads_frequency",
+      "rating": 2
+    }
+  ]
+}

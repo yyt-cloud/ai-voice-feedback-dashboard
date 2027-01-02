@@ -1,0 +1,29 @@
+{
+  "id": "456faacb-19e4-4166-b685-0a77de6fc696",
+  "userName": "Janardhan BR",
+  "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocIrZa0u_8aTsujrC6qFbnTb5On_3kUXeaYbC5IlMi1vz1taew=mo",
+  "date": "2027-01-01T05:06:55.228Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=456faacb-19e4-4166-b685-0a77de6fc696",
+  "title": null,
+  "text": "Can't type 2 words a second.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_heat",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

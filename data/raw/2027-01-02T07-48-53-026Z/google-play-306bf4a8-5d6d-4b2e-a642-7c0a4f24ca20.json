@@ -1,0 +1,29 @@
+{
+  "id": "306bf4a8-5d6d-4b2e-a642-7c0a4f24ca20",
+  "userName": "Anthony Beise",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUXAoLVfgUAltnOiW5CWNK3HdoLMoeWxYk5LBpqql9rFAN7_c6VXQ",
+  "date": "2026-12-31T20:29:16.633Z",
+  "score": 2,
+  "scoreText": "2",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=306bf4a8-5d6d-4b2e-a642-7c0a4f24ca20",
+  "title": null,
+  "text": "Honestly, the voice-to-text works flawlessly, and I thoroughly enjoy it. I think the two things that would make this 5-star are: 1. The cost of the paywall: $20 a year I could see doing, $12 a month I can't. 2. If I could integrate the Tapbox into my actual keyboard instead of it being a separate overlay. Those two options would make this a 5-star.",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 1,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_visual_appeal",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_app_quality_ads_presence",
+      "rating": 2
+    },
+    {
+      "criteria": "vaf_phase1_collaborative_editing",
+      "rating": 3
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "8476d999-21a3-4ac5-9e6e-45eb747c37c1",
+  "userName": "Angel Repollet",
+  "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUQm0aimfb7iN63Eh-cyGTCsNLuk_jcZj1KYGUOUZyyVKoRDLwXXw",
+  "date": "2026-12-29T10:27:45.150Z",
+  "score": 5,
+  "scoreText": "5",
+  "url": "https://play.google.com/store/apps/details?id=com.wispr.flowapp&reviewId=8476d999-21a3-4ac5-9e6e-45eb747c37c1",
+  "title": null,
+  "text": "Awesome I was talking in my diary by using \"Wispr Flow\" I must have said about 300 words into my phone and this app ONLY got 1 word wrong but that was my fault because I coughed but this app work perfect 👌 super happy",
+  "replyDate": null,
+  "replyText": null,
+  "version": "2.9.1",
+  "thumbsUp": 0,
+  "criterias": [
+    {
+      "criteria": "vaf_app_quality_battery_efficiency",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_phase1_collaboration",
+      "rating": 3
+    },
+    {
+      "criteria": "vaf_app_quality_ads_intrusiveness",
+      "rating": 3
+    }
+  ]
+}
